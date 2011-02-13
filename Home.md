@@ -9,7 +9,13 @@
 * [[enums]]
 * [[IdentityMatrix]]
  
+** Global settings**:
 
+* [[setGlobalAmbient]]
+* [[setGlobalDepthAlpha]]
+* [[setDefaultFilter]]
+ 
+ 
 **Utility Libs**:
 
 * [[vec2]]
@@ -25,13 +31,7 @@
 * [[genLatheObject]]
  
  
-** Global settings**:
 
-* [[setGlobalAmbient]]
-* [[setGlobalDepthAlpha]]
-* [[setDefaultFilter]]
- 
- 
 **Loaders**:
 
 * [[loadMesh]]
