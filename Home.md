@@ -1,39 +1,43 @@
 # CubicVR.js Reference Guide
-
-
+ 
+ 
 ### CubicVR namespace:
-
-
+ 
 * **Core**
   * GLCore
   * enums
   * IdentityMatrix
-
-
+ 
+ 
 * **Utility Libs**
   * vec2
   * vec3
   * mat4
   * util
-
+ 
+ 
 * **Mesh Generators**
-* genPlaneObject
-* genBoxObject
-* genLatheObject
-
+  * genPlaneObject
+  * genBoxObject
+  * genLatheObject
+ 
+ 
 * ** Global settings **
   * setGlobalAmbient
   * setGlobalDepthAlpha
   * setDefaultFilter
-
+ 
+ 
 * **Loaders**
   * loadMesh
   * loadCollada
-
+ 
+ 
 * **Direct Rendering**
   * renderObject
-
-* **Classes*
+ 
+ 
+* **Classes**
   * AutoCamera
   * Camera
   * DeferredBin
@@ -63,4 +67,5 @@
   * Texture
   * Transform
   * UVMapper
-
+ 
+ 
