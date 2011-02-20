@@ -1,6 +1,6 @@
 # CubicVR.Mesh
 
-The Mesh class is used to provide high-level construction to compose compiled VBO structures for use with renderObject()
+The Mesh class is used to provide high-level interface to compose indexed VBO structures for use with renderObject().  It provides a manageable container for triangles, quads, UV coordinates, segment groups, normals and material information.
 
 ### Constructor
 * **Mesh**(*name*)  
