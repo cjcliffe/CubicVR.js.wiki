@@ -1,4 +1,4 @@
-# CubicVR API Reference 
+# CubicVR.js API Reference 
  
 ### CubicVR namespace:
  
