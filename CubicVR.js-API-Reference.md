@@ -5,8 +5,9 @@
 **Core**:
 
 * [[GLCore]]
-* [[enums]]
-* [[IdentityMatrix]]  
+* [[MainLoop]]
+* [[Timer]]
+* [[IdentityMatrix]]
  
 ** Global settings**:
 
