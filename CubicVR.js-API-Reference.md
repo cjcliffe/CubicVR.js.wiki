@@ -21,7 +21,7 @@
 * [[vec3]]
 * [[mat4]]
 * [[util]]
- 
+* [[primitives]]
  
 **Mesh Generators**:
 
