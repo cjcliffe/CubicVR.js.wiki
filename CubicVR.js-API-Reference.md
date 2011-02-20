@@ -57,6 +57,7 @@
 * [[GML]]
 * [[Landscape]]
 * [[Light]]
+* [[MainLoop]]
 * [[Material]]
 * [[Mesh]]
 * [[MeshPool]]
@@ -75,6 +76,7 @@
 * [[Shader]]
 * [[SkyBox]]
 * [[Texture]]
+* [[Timer]]
 * [[Transform]]
-* [[UVMapper]]  
+* [[UVMapper]]
  
