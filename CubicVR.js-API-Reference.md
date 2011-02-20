@@ -28,7 +28,10 @@
 * [[genPlaneObject]]
 * [[genBoxObject]]
 * [[genLatheObject]]
- 
+* [[genTorusObject]]
+* [[genConeObject]]
+* [[genCylinderObject]]
+* [[genSphereObject]]
  
 
 **Loaders**:
