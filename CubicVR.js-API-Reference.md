@@ -6,13 +6,13 @@
 
 * [[GLCore]]
 * [[enums]]
-* [[IdentityMatrix]]
+* [[IdentityMatrix]]  
  
 ** Global settings**:
 
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
-* [[setDefaultFilter]]
+* [[setDefaultFilter]]  
  
  
 **Utility Libs**:
@@ -21,7 +21,7 @@
 * [[vec3]]
 * [[mat4]]
 * [[util]]
-* [[primitives]]
+* [[primitives]]  
  
 **Mesh Generators**:
 
@@ -31,18 +31,18 @@
 * [[genTorusObject]]
 * [[genConeObject]]
 * [[genCylinderObject]]
-* [[genSphereObject]]
+* [[genSphereObject]]  
  
 
 **Loaders**:
 
 * [[loadMesh]]
-* [[loadCollada]]
+* [[loadCollada]]  
  
  
 **Direct Rendering**:
 
-* [[renderObject]]
+* [[renderObject]]  
  
  
 **Classes**:
@@ -75,5 +75,5 @@
 * [[SkyBox]]
 * [[Texture]]
 * [[Transform]]
-* [[UVMapper]]
+* [[UVMapper]]  
  
