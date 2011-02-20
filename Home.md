@@ -1,4 +1,4 @@
-# CubicVR.js Reference Guide
+# CubicVR.js Wiki
 
 ### Basic Tutorials
   * Cube
