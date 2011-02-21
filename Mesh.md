@@ -4,20 +4,20 @@ The Mesh class is used to provide high-level interface to compose indexed VBO st
 
 ## Constructor:
 <br>
-### _Mesh(name)_
+### _Mesh( name )_
 <br>
 ## Methods:
 <br>
-### _addPoint(p)_
+### _addPoint( point )_
 **Purpose**:  
 Add one or more points to the mesh, a point is just a position in space relative to the mesh's center.  
 **Parameters**:  
-*p* - A single point or array of points, a point is an array with 3 float elements representing X, Y and Z coordinates: ` [1,2,3] `  
+*point* - A single point or array of points, a point is an array with 3 float elements representing X, Y and Z coordinates: ` [1,2,3] `  
 **Returns**:  
 The index of the last point added in ` Mesh.points[] `.  
 <br><br>
 
-### _addFace(point_list, face_number, face_material, face_segment)_  
+### _addFace( point_list, face_number, face_material, face_segment )_  
 **Purpose**:  
 Add a [[Face]] to the Mesh using the index of points that belong to this mesh.  
 **Parameters**:  
@@ -29,7 +29,7 @@ Add a [[Face]] to the Mesh using the index of points that belong to this mesh.
 Index of the last face added.  [[Face]] can be obtained through ` Mesh.faces[index] `  
 
 <br><br>
-### _setFaceMaterial(material)_  
+### _setFaceMaterial( material )_  
 **Purpose**:  
 Set the current face [[Material]], subsequent calls to ` Mesh.addFace() ` will have this material applied.  
 **Parameters**:  
@@ -38,7 +38,7 @@ Set the current face [[Material]], subsequent calls to ` Mesh.addFace() ` will h
 none  
 
 <br><br>
-### _getMaterial(material_name)_  
+### _getMaterial( material_name )_  
 **Purpose**:  
 Retrieve the [[Material]] object given by *material_name*  
 **Parameters**:  
@@ -47,7 +47,7 @@ Retrieve the [[Material]] object given by *material_name*
 A [[Material]] object found with the given name of *material_name*, returns NULL if not found.  
 
 <br><br>
-### _booleanAdd(objAdd, transform)_  
+### _booleanAdd( objAdd, transform )_  
 **Purpose**:  
 Boolean add an existing mesh *objAdd* to the current mesh, including Faces, UV's, Materials and Points with optional relative transform of *transform*.
 **Parameters**:  
@@ -89,7 +89,7 @@ Once a mesh has been compiled the source face, point, uv and normal data can be 
 *this* context for Mesh for chaining.  
 
 <br><br>
-### _setSegment(segment, state)_  
+### _setSegment( segment, state )_  
 **Purpose**:  
 Assign the current segment or toggle a segment state.  Segmentation allows you to assign individual faces to segments; they can be set to enabled or disabled at any time to show/hide them during rendering operations.  Segments provide a high-performnace way for you to mask, animate, handle partial visibility (BSP) or otherwise hide parts of the mesh with minimal performance impact.  
 **Parameters**  
