@@ -27,7 +27,6 @@
 
 **Loaders**:
 
-* [[loadMesh]]
 * [[loadCollada]]  
  
  
