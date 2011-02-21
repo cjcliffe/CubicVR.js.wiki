@@ -24,16 +24,6 @@
 * [[util]]
 * [[primitives]]  
  
-**Mesh Generators**:
-
-* [[genPlaneObject]]
-* [[genBoxObject]]
-* [[genLatheObject]]
-* [[genTorusObject]]
-* [[genConeObject]]
-* [[genCylinderObject]]
-* [[genSphereObject]]  
- 
 
 **Loaders**:
 
@@ -50,8 +40,6 @@
 
 * [[AutoCamera]]
 * [[Camera]]
-* [[DeferredBin]]
-* [[DeferredLoadTexture]]
 * [[Envelope]]
 * [[Face]]
 * [[GML]]
