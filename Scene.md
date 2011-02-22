@@ -48,7 +48,7 @@ SceneObject if successful, null if not found.
 Attach a [[SceneObject]] to the scene.  
 **Parameters**:  
 *sceneObj* - A valid [[SceneObject]]  
-*pickable* - true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false ` 
+*pickable* - true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false `  
 *use_octree* - Whether or not to include this [[SceneObject]] in octree visibility calculations.  
 **Returns**:  
 none  
