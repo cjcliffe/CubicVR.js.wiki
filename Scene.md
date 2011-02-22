@@ -59,7 +59,7 @@ none
 Attach a [[Light]] to the scene.  
 **Parameters**:  
 *lightObj* - A valid [[Light]]  
-*use_octree* - Whether or not to include this [[Light]] in octree visibility calculations.  
+*use_octree* - Whether or not to include this [[Light]] in octree visibility calculations, default: ` true `  
 **Returns**:  
 none  
 <br><br>
