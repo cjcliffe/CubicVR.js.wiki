@@ -37,21 +37,17 @@
  
 **Classes**:
 
-* [[AutoCamera]]
 * [[Camera]]
 * [[Envelope]]
 * [[Face]]
 * [[GML]]
 * [[Landscape]]
 * [[Light]]
-* [[MainLoop]]
 * [[Material]]
 * [[Mesh]]
 * [[Motion]]
 * [[NormalMapGen]]
 * [[OcTree]]
-* [[Particle]]
-* [[ParticleSystem]]
 * [[PJSTexture]]
 * [[PostProcessChain]]
 * [[PostProcessShader]]
