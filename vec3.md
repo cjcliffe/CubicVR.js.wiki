@@ -34,7 +34,7 @@ normalized *v*.
 *v1* - First 3D vector, format: ` [1.0, 0.0, 0.0] `  
 *v2* - Second 3D vector, format: ` [0.0, 1.0, 0.0] `  
 **Returns**:  
-dot product of v1 and v2.  
+single float, dot product of v1 and v2.  
 <br><br>
 
 
@@ -48,20 +48,24 @@ angle between v1 and v2 on their common plane in radians.
 
 
 ### _cross( v1, v2 )_  
+**Purpose**:  
+Return vector perpendicular to *v1* and *v2* on their common plane.  
 **Parameters**:  
 *v1* - First 3D vector, format: ` [1.0, 0.0, 0.0] `  
 *v2* - Second 3D vector, format: ` [0.0, 1.0, 0.0] `  
 **Returns**:  
-true if v1 == v2, false otherwise.  
+cross-product of v1 and v2.  
 <br><br>
 
 
-### _multiply( v1, v2 )_  
+### _multiply( v1, c )_  
+**Purpose**:  
+Multiply the vector components by a constant.  
 **Parameters**:  
 *v1* - First 3D vector, format: ` [1.0, 0.0, 0.0] `  
 *v2* - Second 3D vector, format: ` [0.0, 1.0, 0.0] `  
 **Returns**:  
-true if v1 == v2, false otherwise.  
+vector *v1* with each component multiplied by *c*.  
 <br><br>
 
 
