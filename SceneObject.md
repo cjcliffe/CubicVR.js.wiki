@@ -1,6 +1,6 @@
 # CubicVR.SceneObject
 
-The SceneObject class is a container used to represent an object in a scene.  A SceneObject can contain meshes, child SceneObjects or simply be a "Null" pointer or target for reference or animation.
+The SceneObject class is a container used to represent an object in a [[Scene]].  A SceneObject can contain meshes, child SceneObjects or simply be a "Null" pointer or target for reference or animation.
 
 ## Constructors:
 <br>
@@ -13,9 +13,9 @@ The SceneObject class is a container used to represent an object in a scene.  A 
 **Object Constructor**:  
 
 * init object
-  * position - Position in scene or relative to parent, default: ` [0.0, 0.0, 0.0] `
-  * rotation - Rotation in scene or relative to parent, default: ` [0.0, 0.0, 0.0] `
-  * scale - Scale in scene or relative to parent, default: ` [1.0,1.0,1.0] `
+  * position - Position in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `
+  * rotation - Rotation in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `
+  * scale - Scale in [[Scene]] or relative to parent, default: ` [1.0,1.0,1.0] `
   * motion - A [[Motion]] belonging to this SceneObject, default: ` null `
   * name - Name of SceneObject for referencing/retrieval, default: ` null `
 <br>
