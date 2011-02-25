@@ -63,7 +63,7 @@ cross-product of v1 and v2.
 Multiply the vector components by a constant.  
 **Parameters**:  
 *v1* - First 3D vector, format: ` [1.0, 0.0, 0.0] `  
-*v2* - Second 3D vector, format: ` [0.0, 1.0, 0.0] `  
+*c* - A constant, format: ` 1.0 `  
 **Returns**:  
 vector *v1* with each component multiplied by *c*.  
 <br><br>
