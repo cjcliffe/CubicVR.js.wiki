@@ -1,6 +1,6 @@
 # CubicVR.Envelope
 
-The Envelope class provides a way to create and evaluate simple or complex curves.
+The Envelope class provides a generic way to create and evaluate simple or complex curves.  It's primary use is in conjunction with a [[Motion]] controller to animate [[SceneObjects]] in a [[Scene]] but can be used on it's own.
 
 ## Constructor:
 <br>
@@ -30,11 +30,11 @@ Add a new key frame to the Envelope.
 **Parameters**:  
 *time* - Time of keyframe to insert.  
 *value* - Value of key.  
-*key_init* (optional) - An object constructor representing the new key structure/options.
-  
+
+* *key_init* (optional) - An object constructor representing the new key structure/options.  
   * time: Time of keyframe to insert.
   * value: Value of key.
-  * shape: one of the following [[enums]], default ` enums.envelope.shape.TCB `: 
+  * shape: one of the following [[enums]], default ` enums.envelope.shape.TCB `:
     * ` enums.envelope.shape.TCB ` - Tension / Continuity / Bias
     * ` enums.envelope.shape.HERM ` - Hermite
     * ` enums.envelope.shape.BEZ2 ` - 2D Bezier
