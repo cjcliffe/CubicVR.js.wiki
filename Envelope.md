@@ -1,6 +1,6 @@
 # CubicVR.Envelope
 
-The Envelope class provides a simple procedural interface to applying U,V coordinates to a [[Mesh]]
+The Envelope class provides a way to create and evaluate simple or complex curves.
 
 ## Constructor:
 <br>
