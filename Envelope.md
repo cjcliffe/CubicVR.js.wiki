@@ -1,6 +1,6 @@
 # CubicVR.Envelope
 
-The Envelope class provides a generic way to create and evaluate simple or complex curves.  It's primary use is in conjunction with a [[Motion]] controller to animate a [[SceneObject]] in a [[Scene]] but can be used on it's own.
+The Envelope class provides a generic way to create and evaluate simple or complex curves.  It's primary use is in conjunction with a [[Motion]] controller to animate a [[SceneObject]], [[Light]] or [[Camera]] in a [[Scene]] but can be used on it's own.
 
 ## Constructor:
 <br>
