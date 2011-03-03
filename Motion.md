@@ -4,14 +4,15 @@ The Motion class represents a group of [[Envelope]] objects that are used for ID
 
 ## Constructor:
 <br>
-### _Motion( env_init )_
+### _Motion( env_init, key_init )_
 
 **Parameters**:  
-*env_init* - A default constructor object for any [[Envelope]] channels created.  
+*env_init*(optional) - A default behavior constructor object for any [[Envelope]] channels created.  
+*key_init* (optional) - An object constructor representing the default [[Envelope]] key structure/options. Used when not provided otherwise.
+<br>
+**Object Constructor(s)**:  
 
-**Object Constructor**:  
-
-* env_init object
+* *env_init*
   * in_behavior - Input behavior (before envelope start) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
   * out_behavior - Output behavior (after envelope end) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
     * ` enums.envelope.behavior.RESET ` - reset to 0
@@ -20,6 +21,19 @@ The Motion class represents a group of [[Envelope]] objects that are used for ID
     * ` enums.envelope.behavior.OSCILLATE ` - oscillate or "ping-pong"
     * ` enums.envelope.behavior.OFFSET ` - offset repeat (accumulate loop offsets)
     * ` enums.envelope.behavior.LINEAR ` - continue indefinitely at the incoming/outing tangents
+  
+* *key_init*
+  * shape: one of the following [[enums]], default ` enums.envelope.shape.TCB `:
+    * ` enums.envelope.shape.TCB ` - Tension / Continuity / Bias
+    * ` enums.envelope.shape.HERM ` - Hermite
+    * ` enums.envelope.shape.BEZ2 ` - 2D Bezier
+    * ` enums.envelope.shape.LINE ` - Linear
+    * ` enums.envelope.shape.STEP ` - Step (constant)
+    * ` enums.envelope.shape.BEZI ` - 1D Bezier
+  * tension: If using TCB shape, tension value.
+  * continuity: If using TCB shape, continuity value.
+  * bias: If using TCB shape, bias value.
+  * param: Parameters for HERM and BEZ2.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
   
 <br>
 ## Standard Motions:
@@ -87,7 +101,7 @@ Add a new key frame to the Motion at the given envelope controller/motion id.
 *time* - Time of keyframe to insert.  
 *value* - Value of key.  
 
-* *key_init* (optional) - An object constructor representing the new key structure/options.  
+* *key_init* (optional) - An object constructor representing the new key structure/options.  Same as constructor plus time and value.  
   * time: Time of keyframe to insert.
   * value: Value of key.
   * shape: one of the following [[enums]], default ` enums.envelope.shape.TCB `:
@@ -104,7 +118,7 @@ Add a new key frame to the Motion at the given envelope controller/motion id.
   
   
 **Returns**:  
-The inserted key, structure matches *key_init* for setting properties.  
+The inserted [[Envelope]] key, structure matches *key_init* for setting properties.  
 <br><br>
 
 ## _setArray( controllerId, time, value, key_init )_  
