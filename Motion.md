@@ -43,9 +43,7 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
   * *Controller ID*
     * ` enums.motion.POS `  
   * *Motion Channels*
-    * ` enums.motion.X `
-    * ` enums.motion.Y `
-    * ` enums.motion.Z `
+    * ` enums.motion.X ` , ` enums.motion.Y `, ` enums.motion.Z `
   * *Support*: 
     * [[SceneObject]], [[Camera]], [[Light]]
 
@@ -53,9 +51,7 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
   * *Controller ID*
     * ` enums.motion.ROT `  
   * *Motion Channels*
-    * ` enums.motion.X `
-    * ` enums.motion.Y `
-    * ` enums.motion.Z `
+    * ` enums.motion.X `, ` enums.motion.Y `, ` enums.motion.Z `
   * *Support*: 
     * [[SceneObject]], Un-targeted [[Camera]] and [[Light]]
 
@@ -63,9 +59,7 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
   * *Controller ID*
     * ` enums.motion.SCL `  
   * *Motion Channels*
-    * ` enums.motion.X `
-    * ` enums.motion.Y `
-    * ` enums.motion.Z `
+    * ` enums.motion.X `, ` enums.motion.Y `, ` enums.motion.Z `
   * *Support*: 
     * [[SceneObject]]
 
