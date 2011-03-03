@@ -7,7 +7,7 @@ The MainLoop provides a simple way to wrap your main drawing loop.  It also prov
 ### _MainLoop( loopCallback, doClear )_
 **Parameters**:  
 *loopCallback* - Your main draw loop function, it will recieve the parameters _loopCallback( timer, gl )_ for a CubicVR.[[Timer]] and the WebGL Context.  
-*doClear* - Whether or not to call gl.clear( DEPTH_BUFFER | COLOR_BUFFER ) before each frame.  
+*doClear* (optional) - Whether or not to call gl.clear( DEPTH_BUFFER | COLOR_BUFFER ) before each frame, default: ` true `.
 **Returns**:  
 if called with ` new MainLoop(..) ` will return a MainLoop instance, none if used as singleton.  
 **Typical Usage**:  
