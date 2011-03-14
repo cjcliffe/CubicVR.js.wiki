@@ -33,8 +33,6 @@ Get an identity matrix.
 ### _getResult()_  
 **Purpose**:  
 Get the matrix for the current transformation.  
-**Parameters**:  
-*material* - A [[Material]] object to be applied to subsquent faces.  
 **Returns**:  
 4x4 matrix in an array of 16 floats.  
 
