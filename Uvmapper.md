@@ -25,7 +25,7 @@ The UVMapper class provides a simple procedural interface to applying U,V coordi
 <br>
 ### _apply( mesh, material, segment )_
 **Purpose**:  
-Apply the UVMapper to the given [[Mesh]] *mesh* using [[Material]] *material* on segment *segment*.
+Apply the UVMapper to the given [[Mesh]] *mesh* using [[Material]] *material* on segment *segment*.  
 **Parameters**:  
 *mesh* - A [[Mesh]] to apply this UVMapper to.
 *material* - A [[Material]] used on faces in the [[Mesh]] to apply UVMapper to.
