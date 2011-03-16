@@ -72,7 +72,7 @@ none
 <br><br>
 ### _setProjectionMode( projection_mode )_
 **Purpose**:  
-Set the U,V Projection Rotation.  
+Set the U,V Projection mode.  
 **Parameters**:  
 *projection_mode* - Set the U,V Projection Mode, possible CubicVR.[[enums]]:
 
