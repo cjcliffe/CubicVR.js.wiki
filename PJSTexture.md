@@ -5,8 +5,8 @@ The PJSTexture class provides an adapter for Processing.js sketches making it po
 ## Constructor:
 <br>
 ### _PJSTexture( pjs, width, height )_
-**Parameters**:
-*pjs* - The path to a Processing.js sketch, either relative or absolute, i.e. `./sketches/mysketch.pde` or `http://mydomain.com/mysketch.pde`.  
+**Parameters**:  
+*pjs* - The path to a Processing.js sketch, either relative or absolute.  
 *width* - The width of the texture.  
 *height* - The height of the texture.  
 <br>
