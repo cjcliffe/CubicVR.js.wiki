@@ -5,7 +5,7 @@ The Texture class provides a container and loader for images.  Textures can be a
 ## Constructor:
 <br>
 ### _Texture( img_path, filter_type )_
-**Parameters**:
+**Parameters**:  
 *img_path* - The path to an image, either relative or absolute, i.e. `./images/brick.jpg` or `http://mydomain.com/brick.jpg`.  
 *filter_type* - Filter type to set for this image, see *setFilter* for possible enums.  
 <br>
