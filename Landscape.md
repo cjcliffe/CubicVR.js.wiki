@@ -7,7 +7,7 @@ The Landscape class is a [[SceneObject]] that generates and manages a heightfiel
 Currently it only accepts a single material and appears centered at [0,0,0] when added to the scene but will eventually have proper placement and texture spatting support.  
 <br>
 
-## Constructors:
+## Constructor:
 <br>
 ### _Landscape( size, divisions_x, divisions_z, mat )_
 <br>
