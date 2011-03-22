@@ -14,7 +14,7 @@ Currently it only accepts a single material and appears centered at [0,0,0] when
 **Parameters**:  
 *size* - The total length of the axis with the largest number of divisions.  
 *divisions_x* - Total divisions on the X-axis.  
-*divisions_z* - Total divisions on the Y-axis.  
+*divisions_z* - Total divisions on the Z-axis.  
 *mat* - Material to apply.  
 <br>
 Note that faces must have square dimensions on the X/Z axis and therefore only one size is supplied.  If *divisions_x* and *divisions_z* do not match *size* will represent the axis with the highest number of divisions.  
