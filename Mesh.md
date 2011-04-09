@@ -31,7 +31,7 @@ Index of the last face added.  [[Face]] can be obtained through ` Mesh.faces[ind
 <br><br>
 ### _setFaceMaterial( material, facenum )_  
 **Purpose**:  
-Without the *facenum* paremeter the [[Material] *material* will be applied to subsequent ` Mesh.addFace() ` calls.  Otherwise *material* will be applied directly to the face at index *facenum*.  
+Without the *facenum* paremeter the [[Material]] *material* will be applied to subsequent ` Mesh.addFace() ` calls.  Otherwise *material* will be applied directly to the face at index *facenum*.  
 **Parameters**:  
 *material* - A [[Material]] object to be applied.  
 *facenum* (optional) - An existing face number index to apply the material to.  
