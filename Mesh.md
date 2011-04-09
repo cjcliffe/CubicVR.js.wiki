@@ -29,11 +29,12 @@ Add a [[Face]] to the Mesh using the index of points that belong to this mesh.
 Index of the last face added.  [[Face]] can be obtained through ` Mesh.faces[index] `  
 
 <br><br>
-### _setFaceMaterial( material )_  
+### _setFaceMaterial( material, facenum )_  
 **Purpose**:  
-Set the current face [[Material]], subsequent calls to ` Mesh.addFace() ` will have this material applied.  
+Without the *facenum* paremeter the [[Material] *material* will be applied to subsequent ` Mesh.addFace() ` calls.  Otherwise *material* will be applied directly to the face at index *facenum*.  
 **Parameters**:  
-*material* - A [[Material]] object to be applied to subsquent faces.  
+*material* - A [[Material]] object to be applied.  
+*facenum* (optional) - An existing face number index to apply the material to.  
 **Returns**:  
 none  
 
