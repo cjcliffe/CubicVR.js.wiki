@@ -43,7 +43,7 @@ none
 **Purpose**:  
 Retrieve the [[Material]] object given by *material_name*  
 **Parameters**:  
-*material_name* - String of the name given to the [[Material]] you wish to retrieve.
+*material_name* - String of the name given to the [[Material]] you wish to retrieve.  
 **Returns**:  
 A [[Material]] object found with the given name of *material_name*, returns NULL if not found.  
 
@@ -54,6 +54,8 @@ Boolean add an existing mesh *objAdd* to the current mesh, including Faces, UV's
 **Parameters**:  
 *objAdd* - A Mesh object containing the mesh to be added to the current mesh.  
 *transform* (optional) -  A Matrix in an array of 16 floats or a [[Transform]] object representing the placement of this mesh data relative to it's center.  
+**Returns**:  
+none  
 <br><br>
 ### _calcFaceNormals()_  
 **Purpose**:  
@@ -92,7 +94,7 @@ Once a mesh has been compiled the source face, point, uv and normal data can be 
 <br><br>
 ### _setSegment( segment, state )_  
 **Purpose**:  
-Assign the current segment or toggle a segment state.  Segmentation allows you to assign individual faces to segments; they can be set to enabled or disabled at any time to show/hide them during rendering operations.  Segments provide a high-performnace way for you to mask, animate, handle partial visibility (BSP) or otherwise hide parts of the mesh with minimal performance impact.  
+Assign the current segment or toggle a segment state.  Segmentation allows you to assign individual faces to segments; they can be set to enabled or disabled at any time to show/hide them during rendering operations.  Segments provide a high-performance way for you to mask, animate, handle partial visibility (BSP) or otherwise hide parts of the mesh with minimal performance impact.  
 **Parameters**  
 *segment* - The segment you wish to assign or toggle.  If state is not provided the current segment will be changed to *segment* for subsequent faces added to the mesh.  
 *state* (optional) - If *state* is provided it will set the visibility state of *segment* to *state*.  By default all segments are set to visible.  
