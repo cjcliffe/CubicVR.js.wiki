@@ -47,7 +47,7 @@
 * [[Mesh]]
 * [[Motion]]
 * [[NormalMapGen]]
-* [[OcTree]]
+* [[Octree]]
 * [[PJSTexture]]
 * [[PostProcessChain]]
 * [[PostProcessShader]]
