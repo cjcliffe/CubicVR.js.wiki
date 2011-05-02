@@ -12,12 +12,12 @@ Load [Graffiti Markup Language](http://www.graffitimarkuplanguage.com/) data.
 
 ## Structure:
 
-* `name` - Name from GML `name` element.
-* `origin` - `[x, y, z]` origin from GML `origin` element. (default `[0, 0, 0]`)
-* `strokes` - Array of strokes.
-* `bounds` - `[x, y, z]` bounds from GML `screenBounds` element.
-* `upvector` - `[x, y, z]` from GML `up` element.
-
+* GML
+    * `name` - Name from GML `name` element.
+    * `origin` - `[x, y, z]` origin from GML `origin` element. (default `[0, 0, 0]`)
+    * `strokes` - Array of strokes.
+    * `bounds` - `[x, y, z]` bounds from GML `screenBounds` element.
+   * `upvector` - `[x, y, z]` from GML `up` element.
 
 ## Methods:
 
