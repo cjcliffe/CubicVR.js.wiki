@@ -13,16 +13,16 @@ The Camera class represents a camera, typically used in a [[Scene]].  By default
 *farclip* (optional) - Far clipping plane, pixels further than this will be discarded.  
 <br>
 ## Structure:
-<br>
+
 * Camera
-  * position - position, default ` [0.0, 0.0, 0.0] `
-  * rotation - rotation, default ` [0.0, 0.0, 0.0] `
-  * target - target point, default ` [0.0, 0.0, 0.0] `
-  * targeted - targeted? default ` true `
-  * nearclip - near clipping plane, default ` 0.1 `
-  * farclip - far clipping plane, default ` 400.0 `
-  * fov - field of view, in degrees, default ` 60.0 `
-<br>
+    * position - position, default ` [0.0, 0.0, 0.0] `
+    * rotation - rotation, default ` [0.0, 0.0, 0.0] `
+    * target - target point, default ` [0.0, 0.0, 0.0] `
+    * targeted - targeted? default ` true `
+    * nearclip - near clipping plane, default ` 0.1 `
+    * farclip - far clipping plane, default ` 400.0 `
+    * fov - field of view, in degrees, default ` 60.0 `
+
 ## Methods:
 <br>
 ### _setTargeted( targeted )_
