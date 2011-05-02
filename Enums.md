@@ -61,7 +61,7 @@
 * `CubicVR.enums.uv.projection.PLANAR`
 * `CubicVR.enums.uv.projection.SPHERICAL`
 * `CubicVR.enums.uv.projection.CUBIC`
-* `CubicVR.enums.uv.projction.SKY`
+* `CubicVR.enums.uv.projection.SKY`
 
 ## Shader
 
