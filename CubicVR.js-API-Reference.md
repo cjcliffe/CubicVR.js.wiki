@@ -9,7 +9,7 @@
 * [[Timer]]
 * [[IdentityMatrix]]
  
-** Global settings**:
+**Global settings**:
 
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
