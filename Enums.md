@@ -105,21 +105,21 @@
 
 ### shape
 
-* `CubicVR.enums.envelope.shape.TCB`
-* `CubicVR.enums.envelope.shape.HERM`
-* `CubicVR.enums.envelope.shape.BEZI`
-* `CubicVR.enums.envelope.shape.LINE`
-* `CubicVR.enums.envelope.shape.STEP`
-* `CubicVR.enums.envelope.shape.BEZ2`
+* `CubicVR.enums.envelope.shape.TCB` - Tension/Continuity/Bias
+* `CubicVR.enums.envelope.shape.HERM` - Hermite
+* `CubicVR.enums.envelope.shape.BEZI` - 1D Bezier
+* `CubicVR.enums.envelope.shape.LINE` - Linear
+* `CubicVR.enums.envelope.shape.STEP` - Step (constant)
+* `CubicVR.enums.envelope.shape.BEZ2` - 2D Bezier
 
 ### behavior
 
-* `CubicVR.enums.envelope.behavior.RESET`
-* `CubicVR.enums.envelope.behavior.CONSTANT`
-* `CubicVR.enums.envelope.behavior.REPEAT`
-* `CubicVR.enums.envelope.behavior.OSCILLATE`
-* `CubicVR.enums.envelope.behavior.OFFSET`
-* `CubicVR.enums.envelope.behavior.LINEAR`
+* `CubicVR.enums.envelope.behavior.RESET` - Reset to 0
+* `CubicVR.enums.envelope.behavior.CONSTANT` - Maintain values
+* `CubicVR.enums.envelope.behavior.REPEAT` - Repeat
+* `CubicVR.enums.envelope.behavior.OSCILLATE` - Oscillate or "ping-pong"
+* `CubicVR.enums.envelope.behavior.OFFSET` - Offset repeat (accumulate loop offsets)
+* `CubicVR.enums.envelope.behavior.LINEAR` - Continue indefinitely at the incoming/outing tangents
 
 <h2 id="post">Post Processing</h2>
 
