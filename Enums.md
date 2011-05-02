@@ -88,18 +88,18 @@
 
 <h2 id="Motion">Motion</h2>
 
-* `CubicVR.enums.motion.POS`
-* `CubicVR.enums.motion.ROT`
-* `CubicVR.enums.motion.SCL`
-* `CubicVR.enums.motion.FOV`
-* `CubicVR.enums.motion.LENS`
-* `CubicVR.enums.motion.NEARCLIP`
-* `CubicVR.enums.motion.FARCLIP`
-* `CubicVR.enums.motion.INTENSITY`
+* `CubicVR.enums.motion.POS` - Position
+* `CubicVR.enums.motion.ROT` - Rotation
+* `CubicVR.enums.motion.SCL` - Scale
+* `CubicVR.enums.motion.FOV`- Field of View
+* `CubicVR.enums.motion.LENS` - Focal Length
+* `CubicVR.enums.motion.NEARCLIP` - Near Clip plane
+* `CubicVR.enums.motion.FARCLIP` - Far Clip plane
+* `CubicVR.enums.motion.INTENSITY` - Light Intensity
+* `CubicVR.enums.motion.V` - Value for controller
 * `CubicVR.enums.motion.X`
 * `CubicVR.enums.motion.Y`
 * `CubicVR.enums.motion.Z`
-* `CubicVR.enums.motion.V`
 
 <h2 id="Envelope">Envelope</h2>
 
