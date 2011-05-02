@@ -1,41 +1,37 @@
 # CubicVR.js API Reference 
  
-### CubicVR namespace:
+## CubicVR namespace
  
-**Core**:
+### Core:
 
 * [[GLCore]]
 * [[MainLoop]]
 * [[Timer]]
 * [[IdentityMatrix]]
  
-**Global settings**:
+### Global settings:
 
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
 * [[setDefaultFilter]]  
- 
- 
-**Utility Libs**:
+
+### Utility Libs:
 
 * [[vec2]]
 * [[vec3]]
 * [[mat4]]
 * [[util]]
 * [[primitives]]  
- 
 
-**Loaders**:
+### Loaders:
 
 * [[loadCollada]]  
  
- 
-**Direct Rendering**:
+### Direct Rendering:
 
 * [[renderObject]]  
  
- 
-**Classes**:
+### Classes:
 
 * [[Camera]]
 * [[Envelope]]
@@ -61,4 +57,15 @@
 * [[Timer]]
 * [[Transform]]
 * [[UVMapper]]
- 
+
+### Enums:
+
+* [Frustum](enums#Frustum)
+* [Octree](enums#Octree)
+* [Light](enums#Light)
+* [Texture](enums#Texture)
+* [UV](enums#UV)
+* [Shader](enums#Shader)
+* [Motion](enums#Motion)
+* [Envelope](enums#Envelope)
+* [Post Processing](enums#Post)
