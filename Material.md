@@ -20,16 +20,16 @@ The Material class is used to apply color, texture and other surface properties 
   * `opacity` - Opacity, default: ` 1.0 `
   * `shininess` - Shininess, default: ` 1.0 `
   * `max_smooth` - Maximum smoothing angle for this material during ` [[Mesh]].calculateNormals() ` for automatic edge splitting.  default: ` 60.0 `
-  * `name` - Name of this material, used for retrieving materials by name.  
+  * `name` - Name of this material, used for retrieving materials by name.
   * `textures` - texture configuration object
-    * `color` - [[Texture]] to use for this material's ` enums.texture.map.COLOR ` binding.
-    * `envsphere` - [[Texture]] to use for this material's ` enums.texture.map.ENVSPHERE ` binding.
-    * `normal` - [[Texture]] to use for this material's ` enums.texture.map.NORMAL ` binding.
-    * `bump` - [[Texture]] to use for this material's ` enums.texture.map.BUMP ` binding.
-    * `reflect` - [[Texture]] to use for this material's ` enums.texture.map.REFLECT ` binding.
-    * `specular` - [[Texture]] to use for this material's ` enums.texture.map.SPECULAR ` binding.
-    * `ambient` - [[Texture]] to use for this material's ` enums.texture.map.AMBIENT ` binding.
-    * `alpha` - [[Texture]] to use for this material's ` enums.texture.map.ALPHA ` binding.
+     * `color` - [[Texture]] to use for this material's ` enums.texture.map.COLOR ` binding.
+     * `envsphere` - [[Texture]] to use for this material's ` enums.texture.map.ENVSPHERE ` binding.
+     * `normal` - [[Texture]] to use for this material's ` enums.texture.map.NORMAL ` binding.
+     * `bump` - [[Texture]] to use for this material's ` enums.texture.map.BUMP ` binding.
+     * `reflect` - [[Texture]] to use for this material's ` enums.texture.map.REFLECT ` binding.
+     * `specular` - [[Texture]] to use for this material's ` enums.texture.map.SPECULAR ` binding.
+     * `ambient` - [[Texture]] to use for this material's ` enums.texture.map.AMBIENT ` binding.
+     * `alpha` - [[Texture]] to use for this material's ` enums.texture.map.ALPHA ` binding.
     
 ## Methods:
 
