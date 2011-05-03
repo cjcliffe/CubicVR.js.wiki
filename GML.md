@@ -25,8 +25,8 @@ Load [Graffiti Markup Language](http://www.graffitimarkuplanguage.com/) data.
 
 **Parameters**:
 
-* points
-* tstep
+* points - An array of points `[x, y, z]` (**required**)
+* tstep - (Default `0.1`)
 
 **Returns**:
 
@@ -48,11 +48,11 @@ none
 
 **Parameters**:
 
-* seg_mod
-* extrude_depth
-* pwidth
-* divsper
-* do_zmove
+* seg_mod - (Default `0`)
+* extrude_depth - (Default `0`)
+* pwidth - (Default: `0.015`)
+* divsper - (Default: `0.02`)
+* do_zmove - (Default `0`)
 
 **Returns**:
 
