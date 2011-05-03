@@ -24,12 +24,17 @@ Add a shader to the chain.
 **Returns**:
 none
 
+---
 ### _begin()_
 
+---
 ### _end()_
 
+---
 ### _render()_
 
+---
 ### _setBlurOpacity( opacity )_
 
+---
 ### _setBlurIntensity( intensity )_
