@@ -55,3 +55,16 @@ Apply [[Texture]] *texture* to the given *texture_type* of this material.
 **Returns**:
 
 none
+
+## Example usage:
+
+_From [samples/basic/basic_primitives.html](https://github.com/cjcliffe/CubicVR.js/blob/3666b701d9d6c891a6533b9cd9b8ea66103542e3/samples/basic/basic_primitives.html#L26):_
+
+```javascript
+var material1 = new CubicVR.Material(
+   textures: {
+      // Apply texture to the COLOR channel
+      color: new CubicVR.Texture('../images/2576-diffuse.jpg');
+   }
+);
+```
