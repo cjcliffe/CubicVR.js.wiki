@@ -149,3 +149,21 @@ Set the direction of a directional light.
 **Returns**:
 
 none
+
+## Example usage:
+
+_From [samples/basic/materials.html](https://github.com/cjcliffe/CubicVR.js/blob/a1021796c199e5eef64f151b0108e860c7b56ce3/samples/basic/materials.html#L23):_
+
+```javascript
+// ...
+var light = new CubicVR.Light({
+   type: CubicVR.enums.light.type.POINT,
+   method: CubicVR.enums.light.method.DYNAMIC,
+   diffuse: [1,1,1],
+   specular: [1,1,1],
+   position: [0,5,-2],
+   distance: 20
+});
+
+scene.bindLight(light);
+```
