@@ -58,13 +58,19 @@ none
 
 ## Example usage:
 
-_From [samples/basic/basic_primitives.html](https://github.com/cjcliffe/CubicVR.js/blob/3666b701d9d6c891a6533b9cd9b8ea66103542e3/samples/basic/basic_primitives.html#L26):_
+_From [samples/basic/materials.html](https://github.com/cjcliffe/CubicVR.js/blob/a1021796c199e5eef64f151b0108e860c7b56ce3/samples/basic/materials.html#L37):_
 
 ```javascript
-var material1 = new CubicVR.Material(
+var material1 = new CubicVR.Material({
+   color: [80/255, 200/255, 120/255],
+   specular: [1,1,1],
+   shininess: 0.9,
+   env_amount: 1.0,
    textures: {
-      // Apply texture to the COLOR channel
-      color: new CubicVR.Texture('../images/2576-diffuse.jpg');
+      color: new CubicVR.Texture("../images/2576-diffuse.jpg"),
+      normal: new CubicVR.Texture("../images/2576-normal.jpg"),
+      bump: new CubicVR.Texture("../images/2576-bump.jpg"),
+      envsphere: envTex
    }
-);
+});
 ```
