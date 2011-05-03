@@ -15,7 +15,8 @@
 ### type
 
 * `CubicVR.enums.light.type.NULL`
-* `CubicVR.enums.light.type.DIRECTIONAL`
+* `CubicVR.enums.light.type.POINT` - A point light, uses `Light.distance` for maximum range.
+* `CubicVR.enums.light.type.DIRECTIONAL` - A directional light with infinite distance, uses `Light.direction` vector for direction.
 * `CubicVR.enums.light.type.SPOT`
 * `CubicVR.enums.light.type.AREA`
 * `CubicVR.enums.light.type.MAX`
