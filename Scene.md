@@ -151,3 +151,29 @@ Cast a ray and test for any pickable objects that intersect that ray.
 **Returns**:
 
 An array of SceneObjects indexed by distance.  The first element will be the best ray match.
+
+## Example usage:
+
+_From [samples/basic/cube_scene.html](https://github.com/cjcliffe/CubicVR.js/blob/3666b701d9d6c891a6533b9cd9b8ea66103542e3/samples/basic/cube_scene.html#L42):_
+
+```javascript
+// ...
+
+// New scene with our canvas dimensions and default camera with FOV 80
+var scene = new CubicVR.Scene(canvas.width, canvas.height, 80);
+
+// SceneObject container for the mesh
+var boxObject = new CubicVR.SceneObject(boxMesh);
+
+// Add SceneObject containing the mesh to the scene
+scene.bindSceneObject(boxObject);
+
+// set initial camera position and target
+scene.camera.position = [1, 1, 1];
+scene.camera.target = [0, 0, 0];
+
+// Start our main drawing loop, it provides a timer and the gl context as parameters
+CubicVR.MainLoop(function(timer, gl) {
+   scene.render();
+});
+```
