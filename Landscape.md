@@ -4,7 +4,7 @@
 
 The Landscape class is a [[SceneObject]] that generates and manages a heightfield.  It can be bound to a scene using ` [[Scene]].bindSceneObject(..) `.
 
-Currently it only accepts a single material and appears centered at [0,0,0] when added to the scene but will eventually have proper placement and texture spatting support.
+Currently it only accepts a single material and appears centered at `[0,0,0]` when added to the scene but will eventually have proper placement and texture spatting support.
 
 ## Constructor:
 
