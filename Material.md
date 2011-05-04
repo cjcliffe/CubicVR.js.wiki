@@ -70,7 +70,7 @@ var material1 = new CubicVR.Material({
       color: new CubicVR.Texture("../images/2576-diffuse.jpg"),
       normal: new CubicVR.Texture("../images/2576-normal.jpg"),
       bump: new CubicVR.Texture("../images/2576-bump.jpg"),
-      envsphere: envTex
+      envsphere: new CubicVR.Texture("../images/fract_reflections.jpg")
    }
 });
 ```
