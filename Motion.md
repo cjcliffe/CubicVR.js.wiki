@@ -29,46 +29,56 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
 
 * **Position**
   * *Controller ID*
-    * ` enums.motion.POS `
+     * ` enums.motion.POS `
   * *Motion Channels*
-    * ` enums.motion.X ` , ` enums.motion.Y `, ` enums.motion.Z `
+     * ` enums.motion.X `
+     * ` enums.motion.Y `
+     * ` enums.motion.Z `
   * *Support*:
-    * [[SceneObject]], [[Camera]], [[Light]]
+     * [[SceneObject]]
+     * [[Camera]]
+     * [[Light]]
 
 * **Rotation**
   * *Controller ID*
-    * ` enums.motion.ROT `
+     * ` enums.motion.ROT `
   * *Motion Channels*
-    * ` enums.motion.X `, ` enums.motion.Y `, ` enums.motion.Z `
+     * ` enums.motion.X `
+     * ` enums.motion.Y `
+     * ` enums.motion.Z `
   * *Support*:
-    * [[SceneObject]], Un-targeted [[Camera]] and [[Light]]
+     * [[SceneObject]]
+     * Un-targeted [[Camera]]
+     * Un-targeted [[Light]]
 
 * **Scale**
   * *Controller ID*
-    * ` enums.motion.SCL `
+     * ` enums.motion.SCL `
   * *Motion Channels*
-    * ` enums.motion.X `, ` enums.motion.Y `, ` enums.motion.Z `
+     * ` enums.motion.X `
+     * ` enums.motion.Y `
+     * ` enums.motion.Z `
   * *Support*:
-    * [[SceneObject]]
+     * [[SceneObject]]
 
 * **Camera**
   * *Controller IDs*
-    * ` enums.motion.FOV ` - Field of View
-    * ` enums.motion.LENS ` - Lens Focal Length
-    * ` enums.motion.NEARCLIP ` - Near Clip plane
-    * ` enums.motion.FARCLIP ` - Far Clip plane
+     * ` enums.motion.FOV ` - Field of View
+     * ` enums.motion.LENS ` - Lens Focal Length
+     * ` enums.motion.NEARCLIP ` - Near Clip plane
+     * ` enums.motion.FARCLIP ` - Far Clip plane
   * *Motion Channels*
-    * ` enums.motion.V ` - Value for controller
+     * ` enums.motion.V ` - Value for controller
   * *Support*:
-    * [[Camera]]
+     * [[Camera]]
 
 * **Light**
   * *Controller IDs*
-    * ` enums.motion.INTENSITY ` - Light Intensity
+     * ` enums.motion.INTENSITY ` - Light Intensity
   * *Motion Channels*
-    * ` enums.motion.V ` - Value for controller
+     * ` enums.motion.V ` - Value for controller
   * *Support*: 
-    * [[Light]]
+     * [[Light]]
 
 ## Methods:
 
