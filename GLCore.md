@@ -12,9 +12,9 @@ Initialize CubicVR.
 
 **Parameters**:
 
-*gl_in* - An existing Canvas3D/WebGL context, a CANVAS element itself or the ID of CANVAS already in the DOM.  
-*vs_in* - A path to the core vertex shader or the ID of a SCRIPT element with src or content already in the DOM.  
-*fs_in* - A path to the core fragment shader or the ID of a SCRIPT element with src or content already in the DOM.
+* *gl_in* - An existing Canvas3D/WebGL context, a CANVAS element itself or the ID of CANVAS already in the DOM.  
+* *vs_in* - A path to the core vertex shader or the ID of a SCRIPT element with src or content already in the DOM.  
+* *fs_in* - A path to the core fragment shader or the ID of a SCRIPT element with src or content already in the DOM.
 
 **Returns**:
 
@@ -41,14 +41,15 @@ Enable/Disable and update the near/far linear depth for using Depth Alpha.  When
 
 **Parameters**:
 
-*state* - true or false to enable or disable Depth Alpha respectively.  
-*near* - the view NEAR clipping plane.  
-*far* - the view FAR clipping plane.
+* *state* - `true` or `false` to enable or disable Depth Alpha respectively.
+* *near* - the view NEAR clipping plane.
+* *far* - the view FAR clipping plane.
 
 **Returns**:
 
 none  
 
+---
 ### _setDefaultFilter( filterType )_ *alias*: CubicVR.setDefaultFilter()
 
 **Purpose**:
@@ -57,12 +58,12 @@ Set the default texturing filter type for loading textures.
  
 **Parameters**:
 
-*filterType* - One of the following CubicVR.[[enums]]:  
+* *filterType* - One of the following CubicVR.[[enums]]:
+   * `CubicVR.enums.texture.filter.LINEAR`
+   * `CubicVR.enums.texture.filter.LINEAR_MIP`
+   * `CubicVR.enums.texture.filter.NEAREST`
+   * `CubicVR.enums.texture.filter.NEAREST_MIP`
 
-* `CubicVR.enums.texture.filter.LINEAR`
-* `CubicVR.enums.texture.filter.LINEAR_MIP`
-* `CubicVR.enums.texture.filter.NEAREST`
-* `CubicVR.enums.texture.filter.NEAREST_MIP`
+**Returns**:
 
-**Returns**:  
-none  
+none
