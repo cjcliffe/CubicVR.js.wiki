@@ -16,7 +16,7 @@ Add one or more points to the mesh, a point is just a position in space relative
 
 **Parameters**:
 
-*point* - A single point or array of points, a point is an array with 3 float elements representing X, Y and Z coordinates: ` [1,2,3] `
+* *point* - A single point or array of points, a point is an array with 3 float elements representing X, Y and Z coordinates: ` [1,2,3] `
 
 **Returns**:
 
