@@ -8,7 +8,7 @@ The Material class is used to apply color, texture and other surface properties 
 
 **Parameters**:
 
-*init* - This can be undefined, a single string representing the name of the Material or an object constructor.  The object constructor parameters are equivalent to the object structure with the exception of ` Material.textures[] ` being in the format ` Material.textures[enums.texture.map.COLOR] = [[Texture]]; `
+* *init* - This can be undefined, a single string representing the name of the Material or an object constructor.  The object constructor parameters are equivalent to the object structure with the exception of ` Material.textures[] ` being in the format ` Material.textures[enums.texture.map.COLOR] = [[Texture]]; `
 
 **Object Constructor**:
 
