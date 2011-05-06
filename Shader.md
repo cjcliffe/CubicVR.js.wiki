@@ -1,6 +1,6 @@
 # CubicVR.Shader
 
-The Shader class provides a simple wrapper to interface with GLSL shaders, uniforms and attributes.  All attributes and uniforms bound (including array and structured) will also be added to the Shader object as a property with the same name and can be manipulated through gl.uniform*(); calls (bypassing the wrapper functions) for added performance.
+The Shader class provides a simple wrapper to interface with GLSL shaders, uniforms and attributes.  All attributes and uniforms bound (including array and structured) will also be added to the Shader object as a property with the same name and can be manipulated through `gl.uniform*()` calls (bypassing the wrapper functions) for added performance.
 
 ## Constructor:
 
