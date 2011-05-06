@@ -19,6 +19,7 @@ The SceneObject class is a container used to represent an object in a [[Scene]].
   * `scale` - Scale in [[Scene]] or relative to parent, default: ` [1.0,1.0,1.0] `.
   * `motion` - A [[Motion]] belonging to this SceneObject, default: ` null `.
   * `name` - Name of SceneObject for referencing/retrieval, default: ` null `.
+  * `mesh` - A [[Mesh]], default: `null`.
 
 ## Methods:
 
