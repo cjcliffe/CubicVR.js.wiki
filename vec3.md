@@ -124,7 +124,7 @@ Vector difference *v1 - v2*.
 
 **Purpose**:
 
-Return a new position offset from it's an existing *target* or *alt_source* position relative to a movement viewed from position -> target with *xdelta*/*ydelta* movement in that view.
+Return a new position offset from its existing *target* or *alt_source* position, relative to a movement viewed from *position&rarr;target* with *xdelta*/*ydelta* movement in that view.
 
 **Parameters**:
 
@@ -161,7 +161,7 @@ New position, format: ` [0.0, 0.0, 0.0] `
 
 **Purpose**:
 
-Given line segment *ptA* -> *ptB*, calculate the position on the line segment closest to *ptTest*.  Note that the point returned may be *outside* the line segment but it will be on it -- test min/max between your points to be sure.
+Given line segment *ptA&rarr;ptB*, calculate the position on the line segment closest to *ptTest*.  Note that the point returned may be *outside* the line segment but it will be on it; test min/max between your points to be sure.
 
 **Parameters**:
 
@@ -171,4 +171,4 @@ Given line segment *ptA* -> *ptB*, calculate the position on the line segment cl
 
 **Returns**:
 
-The closest point to *ptTest* on line segment *ptA &rarr; ptB*.
+The closest point to *ptTest* on line segment *ptA&rarr;ptB*.
