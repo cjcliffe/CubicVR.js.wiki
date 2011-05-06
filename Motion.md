@@ -166,7 +166,7 @@ Evaluate all envelopes, interpolate and return the values at the given time inde
 
 **Parameters**:
 
-*time* - Time (or X value) to evaluate.
+* *time* - Time (or X value) to evaluate.
 
 **Returns**:
 
