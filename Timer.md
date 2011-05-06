@@ -58,6 +58,10 @@ none
 
 Force time intervals to *f_rate* frames per second regardless of actual time.
 
+**Parameters**:
+
+* *f_rate* - Frames per second.
+
 **Returns**:
 
 none
@@ -115,7 +119,7 @@ Set the current time in Milliseconds.
 
 **Parameters**:
 
-*milliseconds* - Millseconds to set the time to.
+* *milliseconds* - Millseconds to set the time to.
 
 **Returns**:
 
@@ -130,7 +134,7 @@ Set the current time in Seconds.
 
 **Parameters**:
 
-*seconds* - Seconds to set the time to.
+* *seconds* - Seconds to set the time to.
 
 **Returns**:
 
