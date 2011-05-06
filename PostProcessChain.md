@@ -6,22 +6,24 @@
 
 **Parameters**:
 
-* **width** (required)
-* **height** (required)
-* **accumulate** (default **false**)
+* *width* (required)
+* *height* (required)
+* *accumulate* (default `false`)
 
 ## Methods:
 
 ### _addShader( PostProcessShader )_
 
 **Purpose**:
+
 Add a shader to the chain.
 
 **Parameters**:
 
-* **PostProcessShader** - An initialized [[PostProcessShader]].
+* *PostProcessShader* - An initialized [[PostProcessShader]].
 
 **Returns**:
+
 none
 
 ---
