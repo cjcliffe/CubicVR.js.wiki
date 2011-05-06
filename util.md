@@ -125,4 +125,5 @@ Parse a string *text_str* into an array of strings, use *delim* as a separator (
 * *delim* - String containing the delimiter, e.g. ` "," `
 
 **Returns**:
+
 Array of strings extracted from *text_str* delimited by *delim*.
