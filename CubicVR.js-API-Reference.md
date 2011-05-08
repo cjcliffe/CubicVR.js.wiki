@@ -8,7 +8,8 @@
 * [[MainLoop]]
 * [[Timer]]
 * [[IdentityMatrix]]
- 
+* [[MouseViewController]]
+
 ### Global settings:
 
 * [[setGlobalAmbient]]
