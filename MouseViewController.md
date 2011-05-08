@@ -36,7 +36,7 @@ Get the mouse's relative position on the canvas.
 
 **Returns**:
 
-Mouse position, `[x, y]`.
+Mouse position, `[offsetLeft, offsetTop]`.
 
 ## Example usage:
 
