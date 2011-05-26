@@ -6,26 +6,27 @@ The GLCore is used to initialize CubicVR to a new Canvas3D/WebGL context, it als
 
 ### _init( gl_in, vs_in, fs_in )_
 
-**Purpose**:  
+**Purpose**:
 
 Initialize CubicVR.
 
 **Parameters**:
 
-* *gl_in* - An existing Canvas3D/WebGL context, a CANVAS element itself or the ID of CANVAS already in the DOM.  
-* *vs_in* - A path to the core vertex shader or the ID of a SCRIPT element with src or content already in the DOM.  
-* *fs_in* - A path to the core fragment shader or the ID of a SCRIPT element with src or content already in the DOM.
+* *gl_in* - (optional) An existing Canvas3D/WebGL context, a CANVAS element itself or the ID of CANVAS already in the DOM. If not provided, a full-screen canvas is created.
+* *vs_in* - (optional) A path to the core vertex shader or the ID of a SCRIPT element with src or content already in the DOM. Default: `CubicVR_Core.vs`.
+* *fs_in* - (optional) A path to the core fragment shader or the ID of a SCRIPT element with src or content already in the DOM. Default: `CubicVR_Core.fs`.
 
 **Returns**:
 
-WebGL context if successful, ` null ` if not.
+WebGL context if successful, `null` if not.
 
 **Typical Usage**:
 
 ```javascript
-function webGLStart() {  
-   var canvas = document.getElementById("cubicvr-canvas");  
-   var gl = CubicVR.GLCore.init(canvas, "CubicVR/CubicVR_Core.vs", "CubicVR/CubicVR_Core.fs");  
+function webGLStart() {
+   var gl = CubicVR.init();
+   var canvas = CubicVR.getCanvas();  
+ 
    if (!gl) return;  
    // ...  
 }  
