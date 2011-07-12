@@ -14,18 +14,19 @@
 
 ### type
 
-* `CubicVR.enums.light.type.NULL`
+* `CubicVR.enums.light.type.NULL` - No light, used as a placeholder internally or for dummy operations.
 * `CubicVR.enums.light.type.POINT` - A point light, uses `Light.distance` for maximum range.
 * `CubicVR.enums.light.type.DIRECTIONAL` - A directional light with infinite distance, uses `Light.direction` vector for direction.
-* `CubicVR.enums.light.type.SPOT`
-* `CubicVR.enums.light.type.AREA`
-* `CubicVR.enums.light.type.MAX`
+* `CubicVR.enums.light.type.SPOT` - A spot light with direction, distance and cutoff.
+* `CubicVR.enums.light.type.SPOT_SHADOW` - A spot light with direction, distance and cutoff and shadows.
+* `CubicVR.enums.light.type.SPOT_SHADOW_PROJECTOR` - A spot light with direction, distance and cutoff, shadows and a texture projector.
+* `CubicVR.enums.light.type.AREA` - A directional (orthographic) light for shadowing large areas.
 
-### method
+### method - Octree behavior
 
-* `CubicVR.enums.light.method.GLOBAL`
-* `CubicVR.enums.light.method.STATIC`
-* `CubicVR.enums.light.method.DYNAMIC`
+* `CubicVR.enums.light.method.GLOBAL` - light is always on
+* `CubicVR.enums.light.method.STATIC` - light extents are fixed
+* `CubicVR.enums.light.method.DYNAMIC` - light will be tracked dynamically
 
 <h2 id="Texture">Texture</h2>
 
