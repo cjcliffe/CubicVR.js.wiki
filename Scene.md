@@ -47,6 +47,23 @@ Attach a [[SkyBox]] to the Scene, a skybox provides a simple way to provide a ba
 none
 
 ---
+### _bindSceneObject( sceneObj, pickable, use_octree )_
+
+**Purpose**:
+
+Attach a [[SceneObject]] and it's child objects to the scene.
+
+**Parameters**:
+
+* *sceneObj* - A valid [[SceneObject]]
+* *pickable* - true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false `
+* *use_octree* - Whether or not to include this [[SceneObject]] in octree visibility calculations, default: ` true `
+
+**Returns**:
+
+none
+
+---
 ### _getSceneObject( name )_
 
 **Purpose**:
@@ -62,23 +79,22 @@ Retrieve a bound [[SceneObject]] with the given name of *name*.
 SceneObject if successful, null if not found.
 
 ---
-### _bindSceneObject( sceneObj, pickable, use_octree )_
+### _removeSceneObject( sceneObj )_
 
 **Purpose**:
 
-Attach a [[SceneObject]] to the scene.
+Remove a [[SceneObject]] and it's child objects from the scene.
 
 **Parameters**:
 
 * *sceneObj* - A valid [[SceneObject]]
-* *pickable* - true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false `
-* *use_octree* - Whether or not to include this [[SceneObject]] in octree visibility calculations, default: ` true `
 
 **Returns**:
 
 none
 
 ---
+
 ### _bindLight( lightObj, use_octree )_
 
 **Purpose**:
@@ -95,11 +111,75 @@ Attach a [[Light]] to the scene.
 none
 
 ---
+
+### _removeLight( lightObj )_
+
+**Purpose**:
+
+Remove a [[Light]] from the scene.
+
+**Parameters**:
+
+* *lightObj* - A valid [[Light]].
+
+**Returns**:
+
+none
+
+---
+
 ### _bindCamera( cameraObj )_
 
 **Purpose**:
 
 Attach a [[Camera]] to the scene.  Replaces the ` Scene.camera ` binding with *cameraObj*.
+
+**Parameters**:
+
+*cameraObj* - A valid [[Camera]]
+
+**Returns**:
+
+none
+
+---
+
+### _setCamera( cameraObj )_
+
+**Purpose**:
+
+Replaces the ` Scene.camera ` binding with *cameraObj*.
+
+**Parameters**:
+
+*cameraObj* - A valid [[Camera]]
+
+**Returns**:
+
+none
+
+---
+
+### _getCamera( cameraName )_
+
+**Purpose**:
+
+Return the [[Camera]] with the given name *cameraName*.
+
+**Parameters**:
+
+*cameraName* - The name of the [[Camera]]
+
+**Returns**:
+
+A [[Camera]] object if found, null if not.
+
+---
+### _removeCamera( cameraObj )_
+
+**Purpose**:
+
+Remove a [[Camera]] from the scene.
 
 **Parameters**:
 
