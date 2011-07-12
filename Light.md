@@ -22,6 +22,8 @@ The Light class represents a light for use in a [[Scene]] or as a parameter to [
   * `position` - Light position in the world, default: ` [0.0,0.0,0.0] `
   * `direction` - Light direction (vector) for directional lights, default: ` [0.0,0.0,0.0] `
   * `distance` - Maximum light distance for point lights, default: ` 10.0 `
+  * `mapRes` - Shadow resolution when using a shadowed light of type ` SPOT_SHADOW ` or ` SPOT_SHADOW_PROJECTOR ` or ` AREA `, default: ` 512 `
+  * `areaAxis` - When using light type ` AREA ` it specifies the "angle" of the sun from [North/South, East/West]. default: ` [1.0, 1.0] `
 
 ## Methods:
 
@@ -36,8 +38,10 @@ Set the light type.
 * *light_type* - An [enum](enums) representing the light type, one of:  
   * `enums.light.type.POINT` - A point light, uses ` Light.distance ` for maximum range.
   * `enums.light.type.DIRECTIONAL` - A directional light with infinite distance, uses ` Light.direction ` vector for direction.
-  * `enums.light.type.SPOT` - not yet supported
-  * `enums.light.type.AREA` - not yet supported
+  * `enums.light.type.SPOT` - Spotlight
+  * `enums.light.type.SPOT_SHADOW` - Shadowed Spotlight
+  * `enums.light.type.SPOT_SHADOW_PROJECTOR` - Shadowed Spotlight /w projective texture
+  * `enums.light.type.AREA` - Area light
 
 **Returns**:
 
@@ -55,6 +59,23 @@ Set the method of the light, either static or dynamic.  Static lights have addit
 * *method* - An [enum](enums) representing the light method, one of:
   * `enums.light.method.DYNAMIC`
   * `enums.light.method.STATIC`
+
+**Returns**:
+
+none  
+
+---
+### _setParent( parent )_
+
+**Purpose**:
+
+Sets the parent object of the light.  The light's coordinates will become relative to the parent object.  Set parent to ` null ` to remove.
+
+This currently only works with spot and point light types.
+
+**Parameters**:
+
+* *parent* - A parent object such as [[SceneObject]] containing ` obj.tMatrix `.
 
 **Returns**:
 
@@ -145,6 +166,23 @@ Set the direction of a directional light.
 **Parameters**:
 
 * *direction* - An X,Y,Z vector value, format ` [0.0, 0.0, 0.0] `
+
+**Returns**:
+
+none
+---
+### _lookat( x, y, z )_ or _lookat( pos )_
+
+**Purpose**:
+
+Set the direction of a spot or directional light type by using a 'look at' method.
+
+**Parameters**:
+
+* *x* - X position to look at.
+* *y* - Y position to look at.
+* *z* - Z position to look at.
+* *pos* - A position ` [x, y, z] ` to look at.
 
 **Returns**:
 
