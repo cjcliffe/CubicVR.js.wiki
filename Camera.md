@@ -42,6 +42,21 @@ Set the targeting state of the camera.
 none
 
 ---
+### _setParent( parent )_
+
+**Purpose**:
+
+Set the parent object of the camera, position and rotation will become relative to the parent. use ` SceneObject.setParent(null) ` to remove the parent.
+
+**Parameters**:
+
+* *parent* - A parent object such as a [[SceneObject]] that contains a ` obj.tMatrix ` transform.
+
+**Returns**:
+
+none
+
+---
 ### _setClip( nearclip, farclip )_
 
 **Purpose**:
