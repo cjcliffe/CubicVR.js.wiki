@@ -24,6 +24,7 @@ The Light class represents a light for use in a [[Scene]] or as a parameter to [
   * `distance` - Maximum light distance for point lights, default: ` 10.0 `
   * `mapRes` - Shadow resolution when using a shadowed light of type ` SPOT_SHADOW ` or ` SPOT_SHADOW_PROJECTOR ` or ` AREA `, default: ` 512 `
   * `areaAxis` - When using light type ` AREA ` it specifies the "angle" of the sun from [North/South, East/West]. default: ` [1.0, 1.0] `
+  * `projector` - Projector texture used for a light of type ` SPOT_SHADOW_PROJECTOR `, default: ` null `
 
 ## Methods:
 
