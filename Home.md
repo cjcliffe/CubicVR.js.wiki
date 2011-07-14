@@ -1,5 +1,8 @@
 # CubicVR.js Wiki
 
+### Video / Interactive Tutorials
+  * [Blender to WebGL using CubicVR.js (by Al MacDonald)](http://f1lt3r.com/blender-to-webgl/)
+
 ### Basic Tutorials
   * Cube
   * Cube /w Scene
