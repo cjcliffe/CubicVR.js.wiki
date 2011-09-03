@@ -10,11 +10,19 @@
 * [[IdentityMatrix]]
 * [[MouseViewController]]
 
-### Global settings:
+### Global functions:
 
+* [[init]]
+* [[getCanvas]]
+* [[setFixedSize]]
+* [[addResizable]]
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
 * [[setDefaultFilter]]  
+* [[setSoftShadows]]
+* [[setCanvasSizeFactor]]
+* [[setQuality]]
+
 
 ### Utility Libs:
 
@@ -27,15 +35,18 @@
 ### Loaders:
 
 * [[loadCollada]]  
- 
+* [[loadMesh]] 
+
 ### Direct Rendering:
 
-* [[renderObject]]  
+* [[renderObject]]
  
 ### Classes:
 
 * [[Camera]]
+* [[CollisionMap]]
 * [[Envelope]]
+* [[Event]]
 * [[Face]]
 * [[GML]]
 * [[Landscape]]
@@ -43,18 +54,20 @@
 * [[Material]]
 * [[Mesh]]
 * [[Motion]]
-* [[NormalMapGen]]
 * [[Octree]]
+* [[Polygon]]
 * [[PostProcessChain]]
 * [[PostProcessShader]]
 * [[Quaternion]]
 * [[RenderBuffer]]
 * [[Scene]]
 * [[SceneObject]]
+* [[ScenePhysics]]
 * [[Shader]]
 * [[SkyBox]]
 * [[Texture]]
     * [[CanvasTexture]]
+    * [[NormalMapGen]]
     * [[PJSTexture]]
     * [[TextTexture]]
     * [[VideoTexture]]
