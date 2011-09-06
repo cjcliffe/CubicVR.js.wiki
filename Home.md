@@ -12,3 +12,4 @@
 ## Reference:
 
 * [[CubicVR.js API Reference]]
+* [[DevBook CubicVR.js Developers' Handbook]]
