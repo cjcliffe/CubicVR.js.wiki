@@ -47,6 +47,7 @@
 * [[CollisionMap]]
 * [[Envelope]]
 * [[Event]]
+* [[EventHandler]]
 * [[Face]]
 * [[GML]]
 * [[Landscape]]
