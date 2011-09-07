@@ -2,12 +2,12 @@
  
 ## CubicVR namespace
  
-### Core:
+### Core classes and objects:
 
 * [[GLCore]]
+* [[IdentityMatrix]]
 * [[MainLoop]]
 * [[Timer]]
-* [[IdentityMatrix]]
 * [[MouseViewController]]
 
 ### Global functions:
@@ -24,7 +24,7 @@
 * [[setQuality]]
 
 
-### Utility Libs:
+### Utility and Math libraries:
 
 * [[vec2]]
 * [[vec3]]
@@ -32,50 +32,62 @@
 * [[util]]
 * [[primitives]]  
 
-### Loaders:
+### Geometry and Scene loaders:
 
 * [[loadCollada]]  
 * [[loadMesh]] 
 
-### Direct Rendering:
+### Direct [[Mesh]] rendering:
 
 * [[renderObject]]
- 
-### Classes:
 
-* [[Camera]]
-* [[CollisionMap]]
-* [[Envelope]]
-* [[Event]]
-* [[EventHandler]]
+### Mesh and Material classes:
+
 * [[Face]]
-* [[GML]]
-* [[Landscape]]
-* [[Light]]
 * [[Material]]
 * [[Mesh]]
-* [[Motion]]
-* [[Octree]]
-* [[Polygon]]
-* [[PostProcessChain]]
-* [[PostProcessShader]]
-* [[Quaternion]]
-* [[RenderBuffer]]
-* [[RigidBody]]
-* [[Scene]]
-* [[SceneObject]]
-* [[ScenePhysics]]
-* [[Shader]]
-* [[SkyBox]]
 * [[Texture]]
     * [[CanvasTexture]]
     * [[NormalMapGen]]
     * [[PJSTexture]]
     * [[TextTexture]]
     * [[VideoTexture]]
+* [[UVMapper]]
+
+### Scene-related classes:
+
+* [[Camera]]
+* [[GML]]
+* [[Landscape]]
+* [[Light]]
+* [[Scene]]
+* [[SceneObject]]
+* [[Octree]]
+* [[Polygon]]
+* [[PostProcessChain]]
+* [[PostProcessShader]]
+* [[RenderBuffer]]
+* [[SkyBox]]
+
+### Physics classes:
+
+* [[CollisionMap]]
+* [[ScenePhysics]]
+* [[RigidBody]]
+
+### Animation classes:
+
+* [[Envelope]]
+* [[Motion]]
+
+### Utility classes:
+
+* [[Event]]
+* [[EventHandler]]
+* [[Quaternion]]
+* [[Shader]]
 * [[Timer]]
 * [[Transform]]
-* [[UVMapper]]
 
 ### Enums:
 
