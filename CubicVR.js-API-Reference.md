@@ -91,6 +91,7 @@
 
 ### Enums:
 
+* [Event](enums#Event)
 * [Frustum](enums#Frustum)
 * [Octree](enums#Octree)
 * [Light](enums#Light)
