@@ -15,7 +15,7 @@ The Event class is used to represent a universal triggerable event with a functi
 * *interval* - The event interval in seconds, i.e. ` 1/10 ` for 10 calls per second.  Interval 0 runs every frame, default: ` 0 ` 
 * *weight* - (not yet implemented) A numeric value representing weight for the event to ensure some actions are called before others.
 * *enabled* - Whether this event is enabled.  A disabled event will bypass and drop any trigger calls.  default: ` true ` 
-* *properties* - A user-defined set of parameters that can be obtained via ` event.getProperties() ` or individually via ` event.getPropery(name) ` and `  event.setProperty(name,value) ` 
+* *properties* - A user-defined set of parameters that can be obtained via ` event.getProperties() ` or individually via ` event.getProperty(name) ` and `  event.setProperty(name,value) ` 
 * *buffered* - By default every ` Event ` is unbuffered, meaning a call to ` event.getEventProperties() ` will return a single result set.  If multiple events are triggered the ` action ` wil be called once for each.  When buffering is enabled ` event.getEventProperties() ` will return an array with all results since the last `  interval ` 
 * *action* - A function in the format ` function(event, event_handler) ` where event is your ` Event ` object, and event_handler is the calling [[EventHandler]].  This will be called when the event is triggered. 
 
