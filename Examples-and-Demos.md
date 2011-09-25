@@ -241,8 +241,8 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
     A simple test of ray interaction in a Zero-G environment.
 
- → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/physics_zerog.html)  
- → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/physics_zerog.html)
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/physics/physics_zerog.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/physics/physics_zerog.html)
 <br clear=left /><br/>
 <img alt="Physics Zero-G tether experiment" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/physics/physics_zerog_tether.png" align="left" /> ⌘ **Zero-G constraint experiment**
 
@@ -250,8 +250,8 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
     physics environment.  Click two points to add a constraint between
     the objects.
 
- → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/physics_zerog_tether.html)  
- → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/physics_zerog_tether.html)
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/physics/physics_zerog_tether.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/physics/physics_zerog_tether.html)
 <br clear=left /><br/>
 <img alt="Physics First-person grappling experiment with dynamic asteroids" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/physics/physics_grapple_convexhull.png" align="left" /> ⌘ **First-person grappling experiment with dynamic convex hulls**
 
