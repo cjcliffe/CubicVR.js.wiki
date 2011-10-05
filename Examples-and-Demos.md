@@ -77,6 +77,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/basic/material_uvoffset.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/basic/material_uvoffset.html)
 <br clear=left /><br/>
+<img alt="Material UV offset" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/basic/landscape.png" align="left" /> ⌘ **Landscape (experimental)**
+
+    Example of a CubicVR.Landscape providing height and orientation 
+    calculations for surface objects.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/basic/landscape.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/basic/landscape.html)
+<br clear=left /><br/>
 <img alt="Procedural Mesh" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/cubicvrxml/cubicvr_mesh.png" align="left" /> ⌘ **CubicVR XML/JSON Mesh**
 
     The main ship from Flight of the Navigator in CubicVR XML and BF-JSON
