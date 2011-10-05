@@ -84,8 +84,8 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/cubicvrxml/cubicvr_mesh.html)  
  → [Link to Example JSON](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/cubicvrxml/cubicvr_mesh_json.html)  
- → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/cubicvrxml/cubicvr_mesh.html)
- → [Link to Source JSON](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/cubicvrxml/cubicvr_mesh_json.html)
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/cubicvrxml/cubicvr_mesh.html)  
+ → [Link to Source JSON](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/cubicvrxml/cubicvr_mesh_json.html)  
 <br clear=left /><br/>
 <img alt="Procedural Mesh" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/cubicvrxml/procedural_mesh.png" align="left" /> ⌘ **CubicVR XML Procedural Mesh**
 
