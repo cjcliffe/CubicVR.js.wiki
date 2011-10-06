@@ -85,7 +85,7 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/basic/landscape.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/basic/landscape.html)
 <br clear=left /><br/>
-<img alt="Procedural Mesh" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/cubicvrxml/cubicvr_mesh.png" align="left" /> ⌘ **CubicVR XML/JSON Mesh**
+<img alt="Procedural Mesh" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/cubicvrxml/cubicvr_mesh.png?" align="left" /> ⌘ **CubicVR XML/JSON Mesh**
 
     The main ship from Flight of the Navigator in CubicVR XML and BF-JSON
     Format loaded via CubicVR.loadMesh().
