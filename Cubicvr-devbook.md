@@ -1,4 +1,5 @@
 # CubicVR.js Developers' Handbook
+note: work in progress
 
 ### Basics
   * [Initialization](DevBook_Basic_Init)
