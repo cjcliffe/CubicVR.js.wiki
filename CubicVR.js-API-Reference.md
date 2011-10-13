@@ -13,6 +13,7 @@
 ### Global functions:
 
 * [[init]]
+* [[get]]
 * [[getCanvas]]
 * [[setFixedSize]]
 * [[addResizable]]
@@ -22,6 +23,7 @@
 * [[setSoftShadows]]
 * [[setCanvasSizeFactor]]
 * [[setQuality]]
+* [[registerEvent]]
 
 
 ### Utility and Math libraries:
