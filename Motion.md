@@ -14,14 +14,14 @@ The Motion class represents a group of [[Envelope]] objects that are used for ID
 **Object Constructor(s)**:
 
 * *env_init*
-  * `in_behavior` - Input behavior (before envelope start) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
-  * `out_behavior` - Output behavior (after envelope end) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
+  * `in_behavior` - Input behavior (before envelope start) from [[enums]] for this curve, default: ` "constant" `.
+  * `out_behavior` - Output behavior (after envelope end) from [[enums]] for this curve, default: ` "constant" `.
 * *key_init*
-  * `shape`: One of [`enums.envelope.shape`](enums), default ` enums.envelope.shape.TCB `.
-  * `tension`: If using `enums.envelope.shape.TCB`, tension value.
-  * `continuity`: If using `enums.envelope.shape.TCB`, continuity value.
-  * `bias`: If using `enums.envelope.shape.TCB`, bias value.
-  * `param`: Parameters, if using `enum.envelope.shape.HERM` or `enum.envelope.shape.BEZ2`.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
+  * `shape`: One of [`enums.envelope.shape`](enums), default ` "tcb" `.
+  * `tension`: If using `"tcb"`, tension value.
+  * `continuity`: If using `"tcb"`, continuity value.
+  * `bias`: If using `"tcb"`, bias value.
+  * `param`: Parameters, if using `"herm"` or `"bez2"`.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
 
 ## Standard Motions:
 
@@ -29,11 +29,11 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
 
 * **Position**
   * *Controller ID*
-     * ` enums.motion.POS `
+     * `"pos"`, `"position"` or ` enums.motion.POS `
   * *Motion Channels*
-     * ` enums.motion.X `
-     * ` enums.motion.Y `
-     * ` enums.motion.Z `
+     * `"x"` or ` enums.motion.X `
+     * `"y"` or ` enums.motion.Y `
+     * `"z"` or ` enums.motion.Z `
   * *Support*:
      * [[SceneObject]]
      * [[Camera]]
@@ -41,11 +41,11 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
 
 * **Rotation**
   * *Controller ID*
-     * ` enums.motion.ROT `
+     * `"rot"`, `"rotation"` or ` enums.motion.ROT `
   * *Motion Channels*
-     * ` enums.motion.X `
-     * ` enums.motion.Y `
-     * ` enums.motion.Z `
+     * `"x"` or ` enums.motion.X `
+     * `"y"` or ` enums.motion.Y `
+     * `"z"` or ` enums.motion.Z `
   * *Support*:
      * [[SceneObject]]
      * Un-targeted [[Camera]]
@@ -53,30 +53,30 @@ Several classes in CubicVR already support having an ` obj.motion ` property rep
 
 * **Scale**
   * *Controller ID*
-     * ` enums.motion.SCL `
+     * `"scl"`, `"scale"` or ` enums.motion.SCL `
   * *Motion Channels*
-     * ` enums.motion.X `
-     * ` enums.motion.Y `
-     * ` enums.motion.Z `
+     * `"x"` or ` enums.motion.X `
+     * `"y"` or ` enums.motion.Y `
+     * `"z"` or ` enums.motion.Z `
   * *Support*:
      * [[SceneObject]]
 
 * **Camera**
   * *Controller IDs*
-     * ` enums.motion.FOV ` - Field of View
-     * ` enums.motion.LENS ` - Lens Focal Length
-     * ` enums.motion.NEARCLIP ` - Near Clip plane
-     * ` enums.motion.FARCLIP ` - Far Clip plane
+     * `"fov"` or ` enums.motion.FOV ` - Field of View
+     * `"lens"` or ` enums.motion.LENS ` - Lens Focal Length
+     * `"nearclip"` or ` enums.motion.NEARCLIP ` - Near Clip plane
+     * `"farclip"` or ` enums.motion.FARCLIP ` - Far Clip plane
   * *Motion Channels*
-     * ` enums.motion.V ` - Value for controller
+     * `"v"` or ` enums.motion.V ` - Value for controller
   * *Support*:
      * [[Camera]]
 
 * **Light**
   * *Controller IDs*
-     * ` enums.motion.INTENSITY ` - Light Intensity
+     * `"intensity"` or ` enums.motion.INTENSITY ` - Light Intensity
   * *Motion Channels*
-     * ` enums.motion.V ` - Value for controller
+     * `"v"` or ` enums.motion.V ` - Value for controller
   * *Support*: 
      * [[Light]]
 
@@ -97,11 +97,11 @@ Add a new key frame to the Motion at the given envelope controller/motion id.
 * *key_init* (optional) - An object constructor representing the new key structure/options.  Same as constructor plus time and value.
   * `time`: Time of keyframe to insert.
   * `value`: Value of key.
-  * `shape`: One of [`enums.envelope.shape`](enums), default ` enums.envelope.shape.TCB `.
-  * `tension`: If using `enums.envelope.shape.TCB`, tension value.
-  * `continuity`: If using `enums.envelope.shape.TCB`, continuity value.
-  * `bias`: If using `enums.envelope.shape.TCB`, bias value.
-  * `param`: Parameters, if using `enum.envelope.shape.HERM` or `enum.envelope.shape.BEZ2`.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
+  * `shape`: One of [`enums.envelope.shape`](enums), default ` "tcb" `.
+  * `tension`: If using `"tcb"`, tension value.
+  * `continuity`: If using `"tcb"`, continuity value.
+  * `bias`: If using `"tcb"`, bias value.
+  * `param`: Parameters, if using `"herm"` or `"bez2"`.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
 
 **Returns**:
 
