@@ -109,7 +109,7 @@ Add a [[Face]] to the Mesh using the index of points that belong to this mesh.
 * `point_list` : - An indexed list of points for this face, it can be an array of 3 or 4 point indices representing a Triangle or Quad: ` [0,1,2] ` or multiple faces represented in an array: ` [ [0,1,2],[2,3,0],[4,5,6,7] ] `
 * `face_number` : (optional) - Face number (or starting face number if array) to insert these faces.
 * `face_material` : (optional) - Material to apply to the newly added faces, defaults to last material set through ` Mesh.setFaceMaterial() `
-* `face_segment` : (optional) - Segment these faces apply to, defaults to last segmen set through ` Mesh.setSegment(x) `
+* `face_segment` : (optional) - Segment these faces apply to, defaults to last segment set through ` Mesh.setSegment(x) `
 
 **Returns**:
   
@@ -130,7 +130,7 @@ the index of the point added.
 
 ## _getMaterial( `material_name` )_
 
-Retrieve the [[Material]] object given by *material_name*
+Retrieve the [[Material]] object given by `material_name`
 
 **Parameters**:
 
