@@ -4,21 +4,19 @@ Creates an [Octree](http://en.wikipedia.org/wiki/Octree).
 
 ## Constructor:
 
-### _Octree( size, max_depth, root, position, child_index )_
+## _Octree( `size`, `max_depth`, `root`, `position`, `child_index` )_
 
 **Parameters**:
 
-* *size* - Edge length of initial bounding box.
-* *max_depth* - Maximum depth of the octree.
-* *root* - An [[OctreeNode]] to be the root node (optional).
-* *position* - (default: `[0,0,0]`)
+* `size` : Edge length of initial bounding box.
+* `max_depth` : Maximum depth of the octree.
+* `root` : An [[OctreeNode]] to be the root node (optional).
+* `position` : (default: `[0,0,0]`)
 * *child_index*
 
 ## Methods:
 
-### _destroy()_
-
-**Purpose**:
+## _destroy()_
 
 Empties an octree of all child nodes and references.
 
@@ -26,38 +24,31 @@ Empties an octree of all child nodes and references.
 
 none
 
----
-### _remove ( node )_
-
-**Purpose**:
+## _remove ( `node` )_
 
 Removes *node* from an octree.
 
 **Parameters**:
 
-* *node* - Node to remove.
+* `node` : Node to remove.
 
 **Returns**:
 
 none
 
----
-### _contains_point( point )_
-
-**Purpose**:
+## _contains_point( `point` )_
 
 Test if *point* lies within bounding box.
 
 **Parameters**:
 
-* *point* - `[x,y,z]`
+* `point` : `[x,y,z]`
 
 **Returns**:
 
 `true` or `false`
 
----
-### _toString()_
+## _toString()_
 
 *Purpose*:
 
