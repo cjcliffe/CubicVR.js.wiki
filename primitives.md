@@ -15,9 +15,7 @@ var boxMesh = CubicVR.primitives.box({
 
 ## Methods:
 
-### _lathe( init )_
-
-**Purpose**:
+## _lathe( `init` )_
 
 Lathe will perform a lathe revolution for given points around the Y axis and generate the resulting faces.
 
@@ -35,10 +33,7 @@ Lathe will perform a lathe revolution for given points around the Y axis and gen
 
 If *mesh* was supplied, it will return the original mesh instance. Otherwise a new [[Mesh]] will be created and returned.
 
----
-### _box( init )_
-
-**Purpose**:
+## _box( `init` )_
 
 Produces a simple 6 sided box mesh.
 
@@ -55,10 +50,7 @@ Produces a simple 6 sided box mesh.
 
 If *mesh* was supplied, it will return the original mesh instance.  Otherwise a new [[Mesh]] will be created and returned.
 
----
-### _plane( init )_
-
-**Purpose**:
+## _plane( `init` )_
 
 Produces 2 quad faces on the X/Y axis facing back-to-back.
 
@@ -75,10 +67,7 @@ Produces 2 quad faces on the X/Y axis facing back-to-back.
 
 If *mesh* was supplied, it will return the original mesh instance.  Otherwise a new [[Mesh]] will be created and returned.  
 
----
-### _sphere( init )_
-
-**Purpose**:
+## _sphere( `init` )_
 
 Produces a sphere mesh with given radius and longitude/latitude, lathe-based.
 
@@ -97,10 +86,7 @@ Produces a sphere mesh with given radius and longitude/latitude, lathe-based.
 
 If *mesh* was supplied, it will return the original mesh instance.  Otherwise a new [[Mesh]] will be created and returned.  
 
----
-### _torus( init )_
-
-**Purpose**:
+## _torus( `init` )_
 
 Produces a torus (or doughnut, Mmmm... doughnuts) with given inner/outer radius and longitude/latitude divisions, lathe-based.
 
@@ -120,10 +106,7 @@ Produces a torus (or doughnut, Mmmm... doughnuts) with given inner/outer radius 
 
 If *mesh* was supplied, it will return the original mesh instance.  Otherwise a new [[Mesh]] will be created and returned.
 
----
-### _cone( init )_
-
-**Purpose**:
+## _cone( `init` )_
 
 Produces a cone mesh with given base, lathe-based.
 
@@ -142,10 +125,7 @@ Produces a cone mesh with given base, lathe-based.
 
 If *mesh* was supplied, it will return the original mesh instance.  Otherwise a new [[Mesh]] will be created and returned.
 
----
-### _cylinder( init )_
-
-**Purpose**:
+## _cylinder( `init` )_
 
 Produce a cylinder mesh with given radius, height and divisions, lathe-based.
 
