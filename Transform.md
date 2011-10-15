@@ -4,17 +4,15 @@ The Transform class is used in conjunction with [[renderObject]] and other [[mat
 
 ## Constructor:
 
-### _Transform( init_mat )_
+## _Transform( `init_mat` )_
 
 **Parameters**:
 
-* *init_mat* (optional) - An initial matrix for the transform, if not provided the identity matrix will be used.
+* `init_mat` (optional) : An initial matrix for the transform, if not provided the identity matrix will be used.
 
 ## Methods:
 
-### _setIdentity()_
-
-**Purpose**:
+## _setIdentity()_
 
 Sets the current matrix in the stack to the identity matrix.
 
@@ -22,10 +20,7 @@ Sets the current matrix in the stack to the identity matrix.
 
 Transform instance for chaining.
 
----
-### _getIdentity()_
-
-**Purpose**:
+## _getIdentity()_
 
 Get an identity matrix.
 
@@ -33,10 +28,7 @@ Get an identity matrix.
 
 4x4 identity matrix in an array of 16 floats.
 
----
-### _getResult()_
-
-**Purpose**:
+## _getResult()_
 
 Get the matrix for the current transformation.
 
@@ -44,25 +36,19 @@ Get the matrix for the current transformation.
 
 4x4 matrix in an array of 16 floats.
 
----
-### _pushMatrix( mat )_
-
-**Purpose**:
+## _pushMatrix( `mat` )_
 
 Push the stack controller one level, similar to `glPushMatrix()`.
 
 **Parameters**:
 
-* *mat* (optional) - a 4x4 matrix of 16 floats to push to the stack at this level, identity matrix is assumed if not supplied.
+* `mat` (optional) : a 4x4 matrix of 16 floats to push to the stack at this level, identity matrix is assumed if not supplied.
 
 **Returns**:
 
 Transform instance for chaining.
 
----
-### _popMatrix()_
-
-**Purpose**:
+## _popMatrix()_
 
 Pop a matrix off the stack controller one level, similar to `glPopMatrix()`.
 
@@ -70,10 +56,7 @@ Pop a matrix off the stack controller one level, similar to `glPopMatrix()`.
 
 Transform instance for chaining.
 
----
-### _clearStack()_
-
-**Purpose**:
+## _clearStack()_
 
 Clear the entire stack regardless of depth.
 
@@ -81,55 +64,46 @@ Clear the entire stack regardless of depth.
 
 Transform instance for chaining.  
 
----
-### _translate( trans_vec )_  or  _translate( trans_x, trans_y, trans_z )_
-
-**Purpose**:
+## _translate( `trans_vec` )_  or  _translate( `trans_x`, `trans_y`, `trans_z` )_
 
 Apply a translation to the transform.
 
 **Parameters**:
 
-* *trans_vec* - an vector format ` [ x, y, z ] ` to translate by.
-* *trans_x* - x value to translate.
-* *trans_y* - y value to translate.
-* *trans_z* - z value to translate.
+* `trans_vec` : an vector format ` [ x, y, z ] ` to translate by.
+* `trans_x` : x value to translate.
+* `trans_y` : y value to translate.
+* `trans_z` : z value to translate.
 
 **Returns**:
 
 Transform instance for chaining.
 
----
-### _scale( scale_vec )_  or  _scale( scale_x, scale_y, scale_z )_
-
-**Purpose**:
+## _scale( `scale_vec` )_  or  _scale( `scale_x`, `scale_y`, `scale_z` )_
 
 Apply a scale to the transform.
 
 **Parameters**:
 
-* *scale_vec* - an array format ` [ x, y, z ] ` to scale each component by.
-* *scale_x* - x value to scale.
-* *scale_y* - y value to scale.
-* *scale_z* - z value to scale.
+* `scale_vec` : an array format ` [ x, y, z ] ` to scale each component by.
+* `scale_x` : x value to scale.
+* `scale_y` : y value to scale.
+* `scale_z` : z value to scale.
 
 **Returns**:
 
 Transform instance for chaining.
 
----
-### _rotate( rot_vec )_  or  _rotate( ang, x, y, z )_
-
-**Purpose**:
+## _rotate( `rot_vec` )_  or  _rotate( `ang`, `x`, `y`, `z` )_
 
 Apply a rotation to the transform, follows the OpenGL fixed functionality syntax of ` glRotatef(angle, x, y, z); ` or by passing an array performs a standard X,Y,Z rotation of each component.
 
 **Parameters**:
 
-* *rot_vec* - an array format ` [ ang_x, ang_y, ang_z ] ` to rotate each component by.
-* *rot_x* - amount to apply to the x-axis.  i.e. ` trans.rotate(45, 1, 0, 0); `
-* *rot_y* - amount to apply to the y-axis.  i.e. ` trans.rotate(45, 0, 1, 0); `
-* *rot_z* - amount to apply to the z-axis.  i.e. ` trans.rotate(45, 0, 0, 1); `
+* `rot_vec` : an array format ` [ ang_x, ang_y, ang_z ] ` to rotate each component by.
+* `rot_x` : amount to apply to the x-axis.  i.e. ` trans.rotate(45, 1, 0, 0); `
+* `rot_y` : amount to apply to the y-axis.  i.e. ` trans.rotate(45, 0, 1, 0); `
+* `rot_z` : amount to apply to the z-axis.  i.e. ` trans.rotate(45, 0, 0, 1); `
 
 **Returns**:
 
