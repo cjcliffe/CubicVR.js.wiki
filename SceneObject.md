@@ -4,28 +4,26 @@ The SceneObject class is a container used to represent an object in a [[Scene]].
 
 ## Constructor:
 
-### _SceneObject( mesh, name )_
+## _SceneObject( `mesh`, `name` )_
 
 **Parameters**:
 
-* *mesh* - A [[Mesh]], `null` to represent an 'Empty' or an Object Constructor.  Object constructor is equivalent to object structure.  
-* *name* (optional) - String name for the SceneObject used for referencing/retrieval.
+* `mesh` : A [[Mesh]], `null` to represent an 'Empty' or an Object Constructor.  Object constructor is equivalent to object structure.  
+* `name` (optional) : String name for the SceneObject used for referencing/retrieval.
 
 **Object Constructor**:
 
 * init object
-  * `position` - Position in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `.
-  * `rotation` - Rotation in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `.
-  * `scale` - Scale in [[Scene]] or relative to parent, default: ` [1.0,1.0,1.0] `.
-  * `motion` - A [[Motion]] belonging to this SceneObject, default: ` null `.
-  * `name` - Name of SceneObject for referencing/retrieval, default: ` null `.
-  * `mesh` - A [[Mesh]], default: `null`.
+  * `position` : Position in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `.
+  * `rotation` : Rotation in [[Scene]] or relative to parent, default: ` [0.0, 0.0, 0.0] `.
+  * `scale` : Scale in [[Scene]] or relative to parent, default: ` [1.0,1.0,1.0] `.
+  * `motion` : A [[Motion]] belonging to this SceneObject, default: ` null `.
+  * `name` : Name of SceneObject for referencing/retrieval, default: ` null `.
+  * `mesh` : A [[Mesh]], default: `null`.
 
 ## Methods:
 
-### _bindChild( childSceneObject )_
-
-**Purpose**:
+## _bindChild( `childSceneObject` )_
 
 Bind another SceneObject as a child of this object. The child object's transformation becomes relative to the parent.
 
@@ -37,10 +35,7 @@ Bind another SceneObject as a child of this object. The child object's transform
 
 none
 
----
-### _getAABB( )_
-
-**Purpose**:
+## _getAABB( )_
 
 Retrieve the SceneObject's current axis-aligned bounding box information. The AABB is just a bounding box that contains the SceneObject's mesh's transformed bounding box in world space.
 
