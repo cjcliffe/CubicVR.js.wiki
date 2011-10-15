@@ -2,7 +2,7 @@
 
 ## Constructor:
 
-### _PostProcessChain( width, height, accumulate )_
+## _PostProcessChain( `width`, `height`, `accumulate` )_
 
 **Parameters**:
 
@@ -12,31 +12,24 @@
 
 ## Methods:
 
-### _addShader( PostProcessShader )_
-
-**Purpose**:
+## _addShader( `PostProcessShader` )_
 
 Add a shader to the chain.
 
 **Parameters**:
 
-* *PostProcessShader* - An initialized [[PostProcessShader]].
+* `PostProcessShader` : An initialized [[PostProcessShader]].
 
 **Returns**:
 
 none
 
----
-### _begin()_
+## _begin()_
 
----
-### _end()_
+## _end()_
 
----
-### _render()_
+## _render()_
 
----
-### _setBlurOpacity( opacity )_
+## _setBlurOpacity( `opacity` )_
 
----
-### _setBlurIntensity( intensity )_
+## _setBlurIntensity( `intensity` )_
