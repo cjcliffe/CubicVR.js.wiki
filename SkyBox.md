@@ -4,7 +4,7 @@ SkyBox is a convenience class that accomplishes the effect of a consistent surro
 
 ## Constructor:
 
-### _SkyBox( input )_
+## _SkyBox( `input` )_
 
 **Parameters**:
 
@@ -14,7 +14,7 @@ SkyBox is a convenience class that accomplishes the effect of a consistent surro
 
 * *input*
    * `texture`: May be either a string or a `[[Texture]]`. If `texture` is a string, it is treated as a URL and will try to be loaded as a new image.
-  * `mapping`: _(optional)_ While a default UV mapping is implemented, one may be supplied in the form of an array comprised of 6 arrays, one for each face of the SkyBox cube, with the ordering `top`, `bottom`, `left`, `right`, `front`, `back`. Currently, this is the default mapping:
+  * `mapping`: _( `optional` )_ While a default UV mapping is implemented, one may be supplied in the form of an array comprised of 6 arrays, one for each face of the SkyBox cube, with the ordering `top`, `bottom`, `left`, `right`, `front`, `back`. Currently, this is the default mapping:
 ```
 mapping = [ [ 1/3, 0.5, 2/3-tw, 1 ],//top
            [0, 0.5, 1/3, 1],        //bottom
@@ -27,9 +27,7 @@ mapping = [ [ 1/3, 0.5, 2/3-tw, 1 ],//top
 
 ## Methods:
 
-### _onready( )_
-
-**Purpose**:
+## _onready( )_
 
 This event handler is called automatically after texture is loaded to grab correct texel values.
 
