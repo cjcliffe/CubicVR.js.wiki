@@ -6,12 +6,12 @@ It also provides a CubicVR.[[Timer]] as well as the WebGL Context as two paramet
 
 ## Constructor:
 
-### _MainLoop( loopCallback, doClear )_
+## _MainLoop( `loopCallback`, `doClear` )_
 
 **Parameters**:
 
-* *loopCallback* - Your main draw loop function, it will receive the parameters _loopCallback( timer, gl )_ for a CubicVR.[[Timer]] and the WebGL Context.
-* *doClear* (optional) - Whether or not to call `gl.clear( DEPTH_BUFFER | COLOR_BUFFER )` before each frame, default: ` true `.
+* `loopCallback` : Your main draw loop function, it will receive the parameters _loopCallback( `timer`, `gl` )_ for a CubicVR.[[Timer]] and the WebGL Context.
+* `doClear` (optional) : Whether or not to call `gl.clear( DEPTH_BUFFER | COLOR_BUFFER )` before each frame, default: ` true `.
 
 **Returns**:
 
@@ -35,24 +35,19 @@ CubicVR.MainLoop(function (timer,gl) {
 
 ## Methods:
 
-### _setPaused( state )_
-
-**Purpose**:
+## _setPaused( `state` )_
 
 Set the [[Timer]] to paused or unpaused state.
 
 **Parameters**:
 
-* *state* - `true` to pause, `false` to unpause.
+* `state` : `true` to pause, `false` to unpause.
 
 **Returns**:
 
 none
 
----
-### _getPaused()_
-
-**Purpose**:
+## _getPaused()_
 
 Get the [[Timer]] paused state.
 
@@ -60,25 +55,19 @@ Get the [[Timer]] paused state.
 
 `true` if paused, `false` if not.
 
----
-### _setTimerSeconds( timerSeconds )_
-
-**Purpose**:
+## _setTimerSeconds( `timerSeconds` )_
 
 Set the [[Timer]] to a specific time, in Seconds.
 
 **Parameters**:
 
-* *timerSeconds* - The new time in Seconds.
+* `timerSeconds` : The new time in Seconds.
 
 **Returns**:
 
 none
 
----
-### _getTimerSeconds()_
-
-**Purpose**:
+## _getTimerSeconds()_
 
 Get the current time position from the timer in Seconds.
 
@@ -86,10 +75,7 @@ Get the current time position from the timer in Seconds.
 
 [[Timer]] position in Seconds.
 
----
-### _resetTimer()_
-
-**Purpose**:
+## _resetTimer()_
 
 Reset the [[Timer]] to 0.
 
