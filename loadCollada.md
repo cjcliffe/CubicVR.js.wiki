@@ -2,12 +2,12 @@
 
 ## Usage
 
-### _loadCollada( url, image_prefix )_
+### _loadCollada( `url`, `image_prefix` )_
 
 **Parameters**:
 
-* *url* - Location of a Collada model (dae XML, JSON support planned).
-* *image_prefix* - Path prefix for images.
+* `url` : Location of a Collada model (dae XML, JSON support planned).
+* `image_prefix` : Path prefix for images.
 
 **Returns**:
 
