@@ -8,14 +8,14 @@ Currently it only accepts a single material and appears centered at `[0,0,0]` wh
 
 ## Constructor:
 
-### _Landscape( size, divisions_x, divisions_z, mat )_
+## _Landscape( `size`, `divisions_x`, `divisions_z`, `mat` )_
 
 **Parameters**:
 
-* *size* - The total length of the axis with the largest number of divisions.  
-* *divisions_x* - Total divisions on the X-axis.  
-* *divisions_z* - Total divisions on the Z-axis.  
-* *mat* - Material to apply.  
+* `size` : The total length of the axis with the largest number of divisions.  
+* `divisions_x` : Total divisions on the X-axis.  
+* `divisions_z` : Total divisions on the Z-axis.  
+* `mat` : Material to apply.  
 
 Note that faces must have square dimensions on the X/Z axis and therefore only one size is supplied.  If *divisions_x* and *divisions_z* do not match *size* will represent the axis with the highest number of divisions.  
 
@@ -25,9 +25,7 @@ To complete the Landscape you should apply a [[UVMapper]] (if required for textu
 
 ## Methods:
 
-### _getMesh()_
-
-**Purpose**:
+## _getMesh()_
 
 Return the [[Mesh]] generated for the heightfield.  This is required for applying UV, calculating normals and compiling for use in a [[Scene]].
 
@@ -35,73 +33,61 @@ Return the [[Mesh]] generated for the heightfield.  This is required for applyin
 
 The [[Mesh]] representing the heightfield object.
 
----
-### _setIndexedHeight( ipos, jpos, val )_
-
-**Purpose**:
+## _setIndexedHeight( `ipos`, `jpos`, `val` )_
 
 Set the height of the given point index (in divisions) on the X and Z axis.
 
 **Parameters**:
 
-* *x* - Index from 0 to < *divisions_x* along the X-axis.
-* *z* - Index from 0 to < *divisions_z* along the Z-axis.
-* *val* - Y value to set at the given X/Z location.
+* `x` : Index from 0 to < *divisions_x* along the X-axis.
+* `z` : Index from 0 to < *divisions_z* along the Z-axis.
+* `val` : Y value to set at the given X/Z location.
 
 **Returns**:
 
 Height (Y-axis) value of the heightfield at the given X/Z coordinates.
 
----
-### _mapGen( w_func, ipos, jpos, ilen, jlen )_
-
-**Purpose**:
+## _mapGen( `w_func`, `ipos`, `jpos`, `ilen`, `jlen` )_
 
 Step through each point on the heightfield and use the value returned from the supplied function *w_func*.  If index parameters are not supplied it will assume to process the entire field.
 
 **Parameters**:
 
-* *w_func* - The function called for each point on the heightfield to be evaluated. Format is ` function(x, z) {} ` and must return the desired Y-axis value at the given X/Z.
-* *ipos* (optional) - Index from 0 to < *divisions_x* along the X-axis to start.
-* *jpos* (optional) - Index from 0 to < *divisions_z* along the Z-axis to start.
-* *ilen* (optional) - Number of X-axis divisions to walk.
-* *jlen* (optional) - Number of Z-axis divisions to walk.
+* `w_func` : The function called for each point on the heightfield to be evaluated. Format is ` function(x, z) {} ` and must return the desired Y-axis value at the given X/Z.
+* `ipos` (optional) : Index from 0 to < *divisions_x* along the X-axis to start.
+* `jpos` (optional) : Index from 0 to < *divisions_z* along the Z-axis to start.
+* `ilen` (optional) : Number of X-axis divisions to walk.
+* `jlen` (optional) : Number of Z-axis divisions to walk.
 
 **Returns**:
 
 none
 
----
-### _getHeightValue( x, z )_ or _getHeightValue( pt )_
-
-**Purpose**:
+## _getHeightValue( `x`, `z` )_ or _getHeightValue( `pt` )_
 
 Get the Y height value of a given position on the X/Z plane.
 
 **Parameters**:
 
-* *x* - Position on the X-axis.
-* *z* - Position on the Z-axis.
-* *pt* - A point in the format ` [ x, y, z ] ` (y-value will be ignored).
+* `x` : Position on the X-axis.
+* `z` : Position on the Z-axis.
+* `pt` : A point in the format ` [ x, y, z ] ` (y-value will be ignored).
 
 **Returns**:
 
 Height (Y-axis) value of the heightfield at the given X/Z coordinates.
 
----
-### _orient( x, z, width, length, heading )_
-
-**Purpose**:
+## _orient( `x`, `z`, `width`, `length`, `heading` )_
 
 Get the resulting position and rotation for an object to rest on the heightfield given it's position, base dimensions and heading on the X/Z plane.  Additional work is done to ensure the base of the object does not intersect the heightfield.
 
 **Parameters**:
 
-* *x* - Position on the X-axis.
-* *z* - Position on the Z-axis.
-* *width* - The width of the base of the object to orient (local X-axis).
-* *length* - The length of the base of the object to orient (local Z-axis).
-* *heading* - The heading (in degrees) the object is facing.
+* `x` : Position on the X-axis.
+* `z` : Position on the Z-axis.
+* `width` : The width of the base of the object to orient (local X-axis).
+* `length` : The length of the base of the object to orient (local Z-axis).
+* `heading` : The heading (in degrees) the object is facing.
 
 **Returns**:
 
@@ -109,7 +95,7 @@ Resulting position and rotation values in the format ` [ [pos_x, pos_y, pos_z], 
 
 ## Example usage:
 
-_From [samples/basic/landscape.html](https://github.com/cjcliffe/CubicVR.js/blob/8918ce38f41efb6ab4fbae3aa0542cda36965fb5/samples/basic/landscape.html#L43)_
+_From [samples/basic/landscape.html]( `https://github.com/cjcliffe/CubicVR.js/blob/8918ce38f41efb6ab4fbae3aa0542cda36965fb5/samples/basic/landscape.html#L43` )_
 
 ```javascript
 // Generate a grass material for the landscape
