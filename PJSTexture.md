@@ -4,19 +4,17 @@ The PJSTexture class provides an adapter for Processing.js sketches making it po
 
 ## Constructor:
 
-### _PJSTexture( pjs, width, height )_
+## _PJSTexture( `pjs`, `width`, `height` )_
 
 **Parameters**:
 
-* *pjs* - The path to a Processing.js sketch, either relative or absolute.
-* *width* - The width of the texture.
-* *height* - The height of the texture.
+* `pjs` : The path to a Processing.js sketch, either relative or absolute.
+* `width` : The width of the texture.
+* `height` : The height of the texture.
 
 ## Methods:
 
-### _update()_
-
-**Purpose**:
+## _update()_
 
 Render the next frame of the Processing.js sketch to the texture.
 
