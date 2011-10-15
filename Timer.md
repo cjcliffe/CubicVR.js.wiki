@@ -4,13 +4,11 @@ The Timer class provides basic timing and seeking functions. A Timer is provided
 
 ## Constructor:
 
-### _Timer()_
+## _Timer()_
 
 ## Methods:
 
-### _start()_
-
-**Purpose**:
+## _start()_
 
 Start the timer and initialize time to 0.
 
@@ -18,10 +16,7 @@ Start the timer and initialize time to 0.
 
 none
 
----
-### _update()_
-
-**Purpose**:
+## _update()_
 
 Update the timer for the current frame and step the timer.  This will be called automatically by [[MainLoop]].
 
@@ -29,10 +24,7 @@ Update the timer for the current frame and step the timer.  This will be called 
 
 none
 
----
-### _stop()_
-
-**Purpose**:
+## _stop()_
 
 Stop the timer and mark the *end_time* property.
 
@@ -40,10 +32,7 @@ Stop the timer and mark the *end_time* property.
 
 none
 
----
-### _reset()_
-
-**Purpose**:
+## _reset()_
 
 Start the timer and reset time to 0.
 
@@ -51,25 +40,19 @@ Start the timer and reset time to 0.
 
 none
 
----
-### _lockFramerate( f_rate )_
-
-**Purpose**:
+## _lockFramerate( `f_rate` )_
 
 Force time intervals to *f_rate* frames per second regardless of actual time.
 
 **Parameters**:
 
-* *f_rate* - Frames per second.
+* `f_rate` : Frames per second.
 
 **Returns**:
 
 none
 
----
-### _unlock()_
-
-**Purpose**:
+## _unlock()_
 
 Disable any calls to `lockFramerate(..)`.
 
@@ -77,10 +60,7 @@ Disable any calls to `lockFramerate(..)`.
 
 none
 
----
-### _locked()_
-
-**Purpose**:
+## _locked()_
 
 Checks if the timer is locked or not.
 
@@ -88,10 +68,7 @@ Checks if the timer is locked or not.
 
 `true` if framerate is locked, `false` if not.
 
----
-### _getMilliseconds()_
-
-**Purpose**:
+## _getMilliseconds()_
 
 Get the current time in Milliseconds.
 
@@ -99,10 +76,7 @@ Get the current time in Milliseconds.
 
 Time in Milliseconds
 
----
-### _getSeconds()_
-
-**Purpose**:
+## _getSeconds()_
 
 Get the current time in Seconds.
 
@@ -110,40 +84,31 @@ Get the current time in Seconds.
 
 Time in Seconds.
 
----
-### _setMilliseconds( milliseconds )_
-
-**Purpose**:
+## _setMilliseconds( `milliseconds` )_
 
 Set the current time in Milliseconds.
 
 **Parameters**:
 
-* *milliseconds* - Millseconds to set the time to.
+* `milliseconds` : Millseconds to set the time to.
 
 **Returns**:
 
 none  
 
----
-### _setSeconds( seconds )_
-
-**Purpose**:
+## _setSeconds( `seconds` )_
 
 Set the current time in Seconds.
 
 **Parameters**:
 
-* *seconds* - Seconds to set the time to.
+* `seconds` : Seconds to set the time to.
 
 **Returns**:
 
 none
 
----
-### _getLastUpdateSeconds()_
-
-**Purpose**:
+## _getLastUpdateSeconds()_
 
 Return the time interval between this update and last in Seconds.
 
@@ -151,10 +116,7 @@ Return the time interval between this update and last in Seconds.
 
 Time interval betwen update() in Seconds.
 
----
-### _getLastUpdateMilliseconds()_
-
-**Purpose**:
+## _getLastUpdateMilliseconds()_
 
 Return the time interval between this update and last in Milliseconds.
 
@@ -162,10 +124,7 @@ Return the time interval between this update and last in Milliseconds.
 
 Time interval betwen update() in Milliseconds
 
----
-### _getTotalMilliseconds()_
-
-**Purpose**:
+## _getTotalMilliseconds()_
 
 Get the total time (excluding pauses and time shifts).
 
@@ -173,10 +132,7 @@ Get the total time (excluding pauses and time shifts).
 
 Total time in Milliseconds.
 
----
-### _getTotalSeconds()_
-
-**Purpose**:
+## _getTotalSeconds()_
 
 Get the total time (excluding pauses and time shifts).
 
@@ -184,10 +140,7 @@ Get the total time (excluding pauses and time shifts).
 
 Total time in Seconds
 
----
-### _getNumUpdates()_
-
-**Purpose**:
+## _getNumUpdates()_
 
 Get the total number of calls to update().
 
@@ -195,10 +148,7 @@ Get the total number of calls to update().
 
 Total number of calls to `update()`.
 
----
-### _setPaused( paused )_
-
-**Purpose**:
+## _setPaused( `paused` )_
 
 Set the paused state of the timer. While paused the timer will continue to run but maintain the current time.
 
@@ -210,10 +160,7 @@ Set the paused state of the timer. While paused the timer will continue to run b
 
 none
 
----
-### _getPaused()_
-
-**Purpose**:
+## _getPaused()_
 
 Return the paused state of the timer.
 
