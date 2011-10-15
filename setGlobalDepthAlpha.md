@@ -1,8 +1,6 @@
 # CubicVR.setGlobalDepthAlpha
 
-### _setGlobalDepthAlpha( state, near, far )_ *alias*: CubicVR.[[GLCore]].setDepthAlpha()
-
-**Purpose**:
+### _setGlobalDepthAlpha( `state`, `near`, `far` )_ *alias*: CubicVR.[[GLCore]].setDepthAlpha()
 
 Enable/Disable and update the near/far linear depth for using Depth Alpha.
 
@@ -10,9 +8,9 @@ When Depth Alpha is enabled the resulting Alpha channel after rendering will con
 
 **Parameters**:
 
-* *state* - true or false to enable or disable Depth Alpha respectively.
-* *near* - the view NEAR clipping plane.
-* *far* - the view FAR clipping plane.
+* `state` : true or false to enable or disable Depth Alpha respectively.
+* `near` : the view NEAR clipping plane.
+* `far` : the view FAR clipping plane.
 
 **Returns**:
 
