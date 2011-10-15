@@ -4,24 +4,22 @@ The Texture class provides a container and loader for images.  Textures can be a
 
 ## Constructor:
 
-### _Texture( img_path, filter_type )_
+## _Texture( `img_path`, `filter_type` )_
 
 **Parameters**:
 
-* *img_path* - The path to an image, either relative or absolute, i.e. `./images/brick.jpg` or `http://mydomain.com/brick.jpg`.
-* *filter_type* - Filter type to set for this image, see *setFilter* for possible [[enums]].
+* `img_path` : The path to an image, either relative or absolute, i.e. `./images/brick.jpg` or `http://mydomain.com/brick.jpg`.
+* `filter_type` : Filter type to set for this image, see *setFilter* for possible [[enums]].
 
 ## Methods:
 
-### _setFilter( filter_type )_
-
-**Purpose**:
+## _setFilter( `filter_type` )_
 
 Set the filter type for the texture (interpolation)
 
 **Parameters**:
 
-* *filter_type* - The filter type to set the texture to, options are one of the following CubicVR.[[enums]]:  
+* `filter_type` : The filter type to set the texture to, options are one of the following CubicVR.[[enums]]:  
    * `enums.texture.filter.LINEAR`
    * `enums.texture.filter.LINEAR_MIP` (default)
    * `enums.texture.filter.NEAREST`
@@ -31,10 +29,7 @@ Set the filter type for the texture (interpolation)
 
 none  
 
----
-### _use( texture_unit )_
-
-**Purpose**:
+## _use( `texture_unit` )_
 
 Activate the texture using the given WebGL *texture_unit*, valid inputs are gl.TEXTURE{x}.
 
@@ -42,10 +37,7 @@ Activate the texture using the given WebGL *texture_unit*, valid inputs are gl.T
 
 none
 
----
-### _clear()_
-
-**Purpose**:
+## _clear()_
 
 Clear the texture from it's last use, bind a null in it's place.
 
