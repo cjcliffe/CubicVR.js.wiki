@@ -1,5 +1,7 @@
 # CubicVR.enums
 
+Note that most class constructors and functions expecting a CubicVR.enum.* value will now accept a string simply representing the enum name.  i.e. `"point"` can be used in place of `CubicVR.enums.light.type.POINT`, if an invalid string enum is provided you will see a warning in the console along with a list of the possible values for that enum.
+
 <h2 id="Frustum">Frustum</h2>
 
 ### plane
