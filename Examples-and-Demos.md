@@ -39,7 +39,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/basic/basic_primitives.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/basic/basic_primitives.html)
 <br clear=left /><br/>
-<img alt="Basic Materials" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/basic/materials.png" align="left" /> ⌘ **Basic Materials**
+<img alt="Wireframes" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/wireframe/wireframe_primitives.png" align="left" /> ⌘ **Wireframe**
+
+    Creating and rending a wireframe of triangles or quads 
+    for any [[Mesh]] with optional wireframe material.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/wireframe/wireframe_primitives.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/wireframe/wireframe_primitives.html)
+<br clear=left /><br/><img alt="Basic Materials" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/basic/materials.png" align="left" /> ⌘ **Basic Materials**
 
     Creating and applying various Material and UVMapper objects 
     to primitives.
@@ -103,6 +110,24 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/cubicvrxml/procedural_mesh.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/cubicvrxml/procedural_mesh.html)
 <br clear=left /><br/>
+<img alt="Definitions" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/definitions/definitions_scene.png" align="left" /> ⌘ **CubicVR Constructor Definitions**
+
+    Example of using the implied CubicVR.[[get]] feature to supply an XML or JSON
+    file in place of a constructor. Recursive loading is supported and repeat
+    loads are managed with an internal cache.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/definitions/definitions_scene.html)  
+ → [Link to XML Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/definitions/definitions_scene_xml.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/definitions/definitions_scene.html)  
+ → [Link to XML Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/definitions/definitions_scene_xml.html)  
+<br clear=left /><br/>
+<img alt="Motion" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/motion/cube_animate.png" align="left" /> ⌘ **Animation with the Motion class**
+
+    Using the [[Motion]] class to apply animation to a [[SceneObject]].
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/motion/cube_animate.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/motion/cube_animate.html)
+<br clear=left /><br/>
 <img alt="Basic Custom Shader Material" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/custom_shader/basic_test.png" align="left" /> ⌘ **Basic CustomShader Material**
 
     A simple CustomShader GLSL Material that performs a transform and adds
@@ -143,6 +168,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/shadows/alphamap_shadows.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/shadows/alphamap_shadows.html)
+<br clear=left /><br/>
+<img alt="Post Processing" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/post_process/bloom.png" align="left" /> ⌘ **Post-processing bloom and blur**
+
+    The [[PostProcessChain]] is applied to a scene with a bloom shader loaded
+    and blur settings enabled.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/post_process/bloom.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/post_process/bloom.html)
 <br clear=left /><br/>
 <img alt="Shadowed directional area light" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/shadows/arealight.png" align="left" /> ⌘ **Shadowed Area Light**
 
