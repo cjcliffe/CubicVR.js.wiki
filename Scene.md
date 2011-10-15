@@ -4,22 +4,20 @@ The Scene class is used to represent a collection of [[SceneObject]] objects tha
 
 ## Constructor:
 
-### _Scene( width, height, fov, nearclip, farclip, octree )_
+## _Scene( width, height, fov, nearclip, farclip, octree )_
 
 **Parameters**:
 
-* *width* (optional) - Width of the viewport, typically canvas.width. default: ` 512 `
-* *height* (optional) -  Height of the viewport, typically canvas.height. default: ` 512 `
-* *fov* (optional) -  Field of View, specified in degrees.
-* *nearclip* (optional) - Near clipping plane, pixels closer than this will be discarded.
-* *farclip* (optional) - Far clipping plane, pixels further than this will be discarded.
-* *octree* (optional) - A [[Octree]], if supplied will be used for visibility culling during render().
+* `width` (optional) : Width of the viewport, typically canvas.width. default: ` 512 `
+* `height` (optional) :  Height of the viewport, typically canvas.height. default: ` 512 `
+* `fov` (optional) :  Field of View, specified in degrees.
+* `nearclip` (optional) : Near clipping plane, pixels closer than this will be discarded.
+* `farclip` (optional) : Far clipping plane, pixels further than this will be discarded.
+* `octree` (optional) : A [[Octree]], if supplied will be used for visibility culling during render().
 
 ## Methods:
 
-### _attachOctree( octree )_
-
-**Purpose**:
+## _attachOctree( `octree` )_
 
 Attach an Octree *octree* to the Scene. The Octree provides automatic visibility/culling for the ` Scene.Camera `
 
@@ -31,10 +29,7 @@ Attach an Octree *octree* to the Scene. The Octree provides automatic visibility
 
 none
 
----
-### _setSkyBox( skybox )_
-
-**Purpose**:
+## _setSkyBox( `skybox` )_
 
 Attach a [[SkyBox]] to the Scene, a skybox provides a simple way to provide a background viewable from all angles.
 
@@ -46,27 +41,21 @@ Attach a [[SkyBox]] to the Scene, a skybox provides a simple way to provide a ba
 
 none
 
----
-### _bindSceneObject( sceneObj, pickable, use_octree )_
-
-**Purpose**:
+## _bindSceneObject( `sceneObj`, `pickable`, `use_octree` )_
 
 Attach a [[SceneObject]] and it's child objects to the scene.
 
 **Parameters**:
 
-* *sceneObj* - A valid [[SceneObject]]
-* *pickable* - true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false `
-* *use_octree* - Whether or not to include this [[SceneObject]] in octree visibility calculations, default: ` true `
+* `sceneObj` : A valid [[SceneObject]]
+* `pickable` : true if you wish this object to be pickable via bbRayTest(), false if not, default: ` false `
+* `use_octree` : Whether or not to include this [[SceneObject]] in octree visibility calculations, default: ` true `
 
 **Returns**:
 
 none
 
----
-### _getSceneObject( name )_
-
-**Purpose**:
+## _getSceneObject( `name` )_
 
 Retrieve a bound [[SceneObject]] with the given name of *name*.
 
@@ -78,59 +67,44 @@ Retrieve a bound [[SceneObject]] with the given name of *name*.
 
 SceneObject if successful, null if not found.
 
----
-### _removeSceneObject( sceneObj )_
-
-**Purpose**:
+## _removeSceneObject( `sceneObj` )_
 
 Remove a [[SceneObject]] and it's child objects from the scene.
 
 **Parameters**:
 
-* *sceneObj* - A valid [[SceneObject]]
+* `sceneObj` : A valid [[SceneObject]]
 
 **Returns**:
 
 none
 
----
-
-### _bindLight( lightObj, use_octree )_
-
-**Purpose**:
+## _bindLight( `lightObj`, `use_octree` )_
 
 Attach a [[Light]] to the scene.
 
 **Parameters**:
 
-* *lightObj* - A valid [[Light]].
-* *use_octree* - Whether or not to include this [[Light]] in octree visibility calculations, default: ` true `
+* `lightObj` : A valid [[Light]].
+* `use_octree` : Whether or not to include this [[Light]] in octree visibility calculations, default: ` true `
 
 **Returns**:
 
 none
 
----
-
-### _removeLight( lightObj )_
-
-**Purpose**:
+## _removeLight( `lightObj` )_
 
 Remove a [[Light]] from the scene.
 
 **Parameters**:
 
-* *lightObj* - A valid [[Light]].
+* `lightObj` : A valid [[Light]].
 
 **Returns**:
 
 none
 
----
-
-### _bindCamera( cameraObj )_
-
-**Purpose**:
+## _bindCamera( `cameraObj` )_
 
 Attach a [[Camera]] to the scene.  Replaces the ` Scene.camera ` binding with *cameraObj*.
 
@@ -142,11 +116,7 @@ Attach a [[Camera]] to the scene.  Replaces the ` Scene.camera ` binding with *c
 
 none
 
----
-
-### _setCamera( cameraObj )_
-
-**Purpose**:
+## _setCamera( `cameraObj` )_
 
 Replaces the ` Scene.camera ` binding with *cameraObj*.
 
@@ -158,11 +128,7 @@ Replaces the ` Scene.camera ` binding with *cameraObj*.
 
 none
 
----
-
-### _getCamera( cameraName )_
-
-**Purpose**:
+## _getCamera( `cameraName` )_
 
 Return the [[Camera]] with the given name *cameraName*.
 
@@ -174,10 +140,7 @@ Return the [[Camera]] with the given name *cameraName*.
 
 A [[Camera]] object if found, null if not.
 
----
-### _removeCamera( cameraObj )_
-
-**Purpose**:
+## _removeCamera( `cameraObj` )_
 
 Remove a [[Camera]] from the scene.
 
@@ -189,10 +152,7 @@ Remove a [[Camera]] from the scene.
 
 none
 
----
-### _evaluate( time_index )_
-
-**Purpose**:
+## _evaluate( `time_index` )_
 
 Evaluate any motion controllers to the given *time_index* in seconds and apply relevant transformations.
 
@@ -204,10 +164,7 @@ Evaluate any motion controllers to the given *time_index* in seconds and apply r
 
 none
 
-----
-### _render()_
-
-**Purpose**:
+-## _render()_
 
 Render the scene from the current ` Scene.camera ` point of view.
 
@@ -215,18 +172,15 @@ Render the scene from the current ` Scene.camera ` point of view.
 
 none
 
----
-### _bbRayTest( position, ray, axisMatch )_
-
-**Purpose**:
+## _bbRayTest( `position`, `ray`, `axisMatch` )_
 
 Cast a ray and test for any pickable objects that intersect that ray.
 
 **Parameters**:
 
-* *position* - Source position for ray, typically ` Camera.position ` if picking.
-* *ray* - Ray vector from position, typicaly ` Camera.getRayTo( view_x, view_y ) `.
-* *axisMatch* - How many axes must have a solid picking match to be considered picked; (< 3 = fuzzy match) values 1-3, default: ` 2 `.
+* `position` : Source position for ray, typically ` Camera.position ` if picking.
+* `ray` : Ray vector from position, typicaly ` Camera.getRayTo( view_x, view_y ) `.
+* `axisMatch` : How many axes must have a solid picking match to be considered picked; (< 3 = fuzzy match) values 1-3, default: ` 2 `.
 
 **Returns**:
 
