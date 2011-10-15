@@ -2,18 +2,18 @@
 
 ## Constructor:
 
-### _TextTexture( text, options )_
+## _TextTexture( `text`, `options` )_
 
 **Parameters**:
 
-* *text* - A text string, or an array of lines of text.
-* *options* - Options object.
+* `text` : A text string, or an array of lines of text.
+* `options` : Options object.
 
 **Options object**:
 
 * *options*
-   * `color` - Color, HTML format. (default: `#fff`)
-   * `bgcolor` - Background color, HTML format. (optional)
+   * `color` : Color, HTML format. (default: `#fff`)
+   * `bgcolor` : Background color, HTML format. (optional)
    * `font` Font. (default: `18pt Arial`)
    * `align` 
    * `x`
@@ -23,10 +23,9 @@
 
 ## Methods:
 
-### _update()_
+## _update()_
 
----
-### _clear()_
+## _clear()_
 
 ## Example usage:
 
