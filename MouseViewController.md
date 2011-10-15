@@ -4,33 +4,28 @@ The MouseViewController creates a simple orbital view controller for a canvas an
 
 ## Constructor:
 
-### _MouseViewController( canvas, camera )_
+## _MouseViewController( `canvas`, `camera` )_
 
 **Parameters**:
 
-* *canvas* - A canvas element.
-* *camera* - A [[Camera]].
+* `canvas` : A canvas element.
+* `camera` : A [[Camera]].
 
 ## Methods:
 
-### _setCamera( camera )_
-
-**Purpose**:
+## _setCamera( `camera` )_
 
 Set the camera to be controlled.
 
 **Parameters**:
 
-* *camera* - A [[Camera]].
+* `camera` : A [[Camera]].
 
 **Returns**:
 
 none
 
----
-### _getMousePosition()_
-
-**Purpose**:
+## _getMousePosition()_
 
 Get the mouse's relative position on the canvas.
 
