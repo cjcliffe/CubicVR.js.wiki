@@ -9,7 +9,8 @@ Mesh supports the CubicVR.[[get]] functionality, meaning you can pass a script r
 As well you can pass parts to construct via the `build( obj )` method which is suitable for most ad-hoc mesh formats.  Note that Mesh also takes a duplicate set of the `build( obj )` constructor parameters to allow building a base part directly.
 
 ```js
-obj_init = {
+
+var mesh = new CubicVR.Mesh({
   name: "meshName", // name used to reference the Mesh
   primitives: null, // one or an array of [[primitive]] constructors with `type:` property matching primitive.
   parts: null,      // a single or array of `build( obj )` parts to make.
@@ -25,7 +26,8 @@ obj_init = {
   wireframe: false, // enable wireframe rendering for the mesh if true
   buildWireframe: false,   // build wireframe so it's available for rendering if true.
   wireframeMaterial: null, // a [[Material]] or constructor use for wireframe render. Has [[get]] support.
-}
+});
+
 ```
 
 ## CubicVR.Mesh Methods
@@ -38,7 +40,7 @@ Can be called to construct portions of a mesh via an object constructor.  CubicV
 
 `obj` : An object constructor containing a single mesh part to build or an array of part objects.  
 ```js
-obj = {
+Mesh.build({
     points:   // An array of points, each point is a 3-component [x,y,z] array.
     faces:    // An array of faces, each face is an array of point indices for the face.
     material: // A CubicVR.Material, constructor or [[get]] compatible URI. It will be applied to any faces.
@@ -46,7 +48,7 @@ obj = {
     color:    // An array of color values for each face point.
     segment:  // A segment ID for this part for high-performance render toggling of segmented parts at runtime.
     transform:  // A transform to apply to the constructed part relative to local coordinates
-}
+});
 ```
 
 For `points`, `faces`, `uv` and `color` an array may be provided:  
