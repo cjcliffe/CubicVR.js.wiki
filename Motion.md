@@ -49,16 +49,16 @@ Invoke with the env_init and key_init constructors which will be used for defaul
 ```js
 
 var env_init = {
-  in_behavior:  // Input behavior (before envelope start) for curves, default: "constant".
-  out_behavior: // Output behavior (after envelope end) for curves, default: "constant".
+  in_behavior: "constant",  // Input behavior (before envelope start) for curves
+  out_behavior: "constant"  // Output behavior (after envelope end) for curves
 };
 
 var key_init = {
-  shape:      // One of the shape enumerators, default "tcb".
-  tension:    // If shape "tcb", tension value.
-  continuity: // If shape "tcb", continuity value.
-  bias:       // If shape "tcb", bias value.
-  param:      // If shape "herm" or "bez2" -- relative X/Y tangent pairs: [inTime, inValue, outTime, outValue].
+  shape: "tcb",    // One of the shape enumerators.
+  tension: 0.0,    // If "tcb", tension value.
+  continuity: 0.0, // If "tcb", continuity value.
+  bias: 0.0,       // If "tcb", bias value.
+  param: null      // If "herm"/"bez2" relative X/Y tangent pairs: [inTime, inValue, outTime, outValue].
 };
 
 ```
@@ -78,7 +78,7 @@ Enumerators for the behavior of envelopes (controllers).  Each controller may co
 
 The shape of an envelope determines what function is used to evaluate it.  Some shape types require additional parameters so the default is to use "tcb" or tension-continuity-bias as it requires no additional parameters to provide smooth animation but can be easily tuned per key.
 
-* `"tcb"` : tension-continuity-bias based interpolation.  You can set the `.tension`, `.continuity` and `.bias` of any key, the default for all 3 is `0`.
+* `"tcb"` : tension-continuity-bias based interpolation. You can set the `.tension`, `.continuity` and `.bias` of any key, default for all 3 is `0`.
 * `"line"` : linear interpolation, values move linearly.
 * `"step"` : step interpolation, values remain constant between keys.
 * `"herm"` : Hermite based interpolation.  Use the key `.param` to set tangents: [inTime, inValue, outTime, outValue].
@@ -90,22 +90,16 @@ The shape of an envelope determines what function is used to evaluate it.  Some 
 Several classes in CubicVR already support having an ` obj.motion ` property representing a Motion object that can be applied at the [[Scene]] level using the ` scene.evaluate(index) ` method.  Here are the standard control, motion pairs that are supported:
 
 * **Position** - supported by [[SceneObject]], [[Camera]] and [[Light]]
-  * *Controller ID*
-     * `"pos"` or `"position"` : Object position
-  * *Motion IDs*
-     * `"x"`, `"y"` or `"z"` : X, Y or Z position
+  * *Controller ID* `"pos"` or `"position"` : Object position
+  * *Motion IDs* `"x"`, `"y"` or `"z"` : X, Y or Z position
 
 * **Rotation** - supported by [[SceneObject]], Un-targeted [[Camera]] and Un-targeted [[Light]]
-  * *Controller ID*
-     * `"rot"` or `"rotation"` : Object rotation
-  * *Motion IDs*
-     * `"x"`, `"y"` or `"z"` : X, Y, or Z rotation in euler degrees.
+  * *Controller ID* `"rot"` or `"rotation"` : Object rotation
+  * *Motion IDs* `"x"`, `"y"` or `"z"` : X, Y, or Z rotation in euler degrees.
 
 * **Scale** - supported by [[SceneObject]]
-  * *Controller ID*
-     * `"scl"` or `"scale"` : Object scale
-  * *Motion IDs*
-     * `"x"`, `"y"` or `"z"` : X, Y or Z scale value
+  * *Controller ID* `"scl"` or `"scale"` : Object scale
+  * *Motion IDs* `"x"`, `"y"` or `"z"` : X, Y or Z scale value
 
 * **Camera-specific**
   * *Controller IDs*
@@ -135,13 +129,19 @@ Add a new key frame to the Motion at the given envelope controller/motion id.
 * `time` : Time of keyframe to insert.
 * `value` : Value of key.
 * `key_init` (optional) - An object constructor representing the new key structure/options.  Same as constructor plus time and value.
-  * `time`: Time of keyframe to insert.
-  * `value`: Value of key.
-  * `shape`: One of the shape enumerators, default ` "tcb" `.
-  * `tension`: If using `"tcb"`, tension value.
-  * `continuity`: If using `"tcb"`, continuity value.
-  * `bias`: If using `"tcb"`, bias value.
-  * `param`: Parameters, if using `"herm"` or `"bez2"`.  X/Y tangent pairs in relative offsets, format: ` [inTime, inValue, outTime, outValue] `.
+```js
+
+var key_init = {
+  time: 0.0,       // Time for this key (required)
+  value: 0.0,      // Value for this key (required)
+  shape: "tcb",    // One of the shape enumerators.
+  tension: 0.0,    // If "tcb", tension value.
+  continuity: 0.0, // If "tcb", continuity value.
+  bias: 0.0,       // If "tcb", bias value.
+  param: null      // If "herm"/"bez2" relative X/Y tangent pairs: [inTime, inValue, outTime, outValue].
+};
+
+```
 
 **Returns**:
 
