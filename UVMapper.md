@@ -2,28 +2,42 @@
 
 The UVMapper class provides a simple procedural interface to applying U,V coordinates to a [[Mesh]].
 
-## Constructor:
-
 ## _UVMapper( `init` )_
 
-**Parameters**:
+* `init` : Can be undefined or an object constructor.
 
-* `init` : This can be undefined or an object constructor.
+```js
 
-**Object Constructor**:
+var uvm = new CubicVR.UVMapper({
+  rotation: [0.0,0.0,0.0],  // U,V projection rotation.
+  scale:    [1.0,1.0,1.0],  // U,V projection scale.
+  center:   [0.0,0.0,0.0],  // U,V projection center.
+  wrapW:    1.0,            // Width wrap count for wrapping projectors.
+  wrapH:    1.0,            // Height wrap count for wrapping projectors.
+  projectionMode: "planar", // U,V Projection Mode, see enums.
+  projectionAxis: "x"       // U,V Projection Axis, see enums.
+});
 
-* init object
-  * `rotation` : U,V Projection Rotation,  default: ` [0.0,0.0,0.0] `
-  * `scale` : U,V Scale, default: ` [1.0,1.0,1.0] `
-  * `center` : U,V Projection Center, default: ` [0.0,0.0,0.0] `
-  * `projectionMode` : U,V Projection Mode, default: ` enums.uv.projection.PLANAR ` see setProjectionMode() for options.
-  * `projectionAxis` : U,V Projection Axis, default: ` enums.uv.axis.X ` see setProjectionAxis() for options.
-  * `wrapW` : Width wrap count for wrapping projectors, default: ` 1.0 `
-  * `wrapH` : Height wrap count for wrapping projectors, default: ` 1.0 `
+```
+
+## Enumerators:
+
+### Projection mode
+* `"planar"` : Planar projection along the given projection axis.
+* `"cylindrical"` : Cylindrical projection around the given projection axis.
+* `"spherical"` : Spherical projection around the given projection axis.
+* `"cubic"` : Cubic mapping applied based on surface normal direction.
+* `"sky"` : Cube-map sky mapping for application of a sky cube map.
+
+### Projection axis for `"planar"`, `"cylindrical"` and `"spherical"` mapping
+* `"x"` : Projection on or around the X axis.
+* `"y"` : Projection on or around the Y axis.
+* `"z"` : Projection on or around the Z axis.
+
 
 ## Methods:
 
-## _apply( `mesh`, `material`, `segment` )_
+## _apply( `mesh`, `material`, `segment`, `start_face`, `end_face` )_
 
 Apply the UVMapper to the given [[Mesh]] *mesh* using [[Material]] *material* on segment *segment*.
 
@@ -32,10 +46,12 @@ Apply the UVMapper to the given [[Mesh]] *mesh* using [[Material]] *material* on
 * `mesh` : A [[Mesh]] to apply this UVMapper to.
 * `material` : A [[Material]] used on faces in the [[Mesh]] to apply UVMapper to.
 * `segment` (optional) : A specific segment to apply this UVMapper to, default: ` 0 `
+* `start_face` (optional) : A specific face number to start at, default ` 0 `
+* `end_face` (optional) : A specific face number to end at, default ` mesh.faces.length-1 `
 
 **Returns**:
 
-none
+*this* reference for chaining operations.
 
 ## _setRotation( `rotation` )_
 
@@ -79,10 +95,7 @@ Set the U,V Projection Axis.
 
 **Parameters**:
 
-* `projection_axis` : Set the U,V Projection Axis, possible CubicVR.[[enums]]:
-   * `enums.uv.axis.X`
-   * `enums.uv.axis.Y`
-   * `enums.uv.axis.Z`
+* `projection_axis` : Set the U,V Projection Axis, `"x"`, `"y"` or `"z"`
 
 **Returns**:
 
@@ -94,12 +107,7 @@ Set the U,V Projection mode.
 
 **Parameters**:
 
-* `projection_mode` : Set the U,V Projection Mode, possible CubicVR.[[enums]]:
-   * `enums.uv.projection.PLANAR`
-   * `enums.uv.projection.CYLINDRICAL`
-   * `enums.uv.projection.SPHERICAL`
-   * `enums.uv.projection.CUBIC`
-   * `enums.uv.projection.SKY`
+* `projection_mode` : Set the U,V Projection Mode, `"planar"`, `"cylindrical"`, `"spherical"`, `"cubic"` or `"sky"`
 
 **Returns**:
 
