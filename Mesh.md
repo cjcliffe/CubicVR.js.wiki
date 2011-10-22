@@ -221,6 +221,8 @@ Prepares edges for wireframe.  If you wish to render wireframe this must be call
 
 ## _subdivide( `level`, `catmull_clark` )_
 
+Performs Catmull-Clark subdivision on the mesh or optionally regular subdivision.  Number of levels may be supplied (recursive) and repeat calls can be made.  
+
 **Parameters**:
 
 `level` (optional) : Number of levels of subdivision to apply, default: `1`.  
