@@ -219,6 +219,17 @@ Prepares edges for wireframe.  If you wish to render wireframe this must be call
 
 *this* context for Mesh for chaining.
 
+## _subdivide( `level`, `catmull_clark` )_
+
+**Parameters**:
+
+`level` (optional) : Number of levels of subdivision to apply, default: `1`.  
+`catmull_clark` (optional) : Whether to apply Catmull-Clark subdivision, if `false` regular subdivision is applied, default: `true`.  
+
+**Returns**:  
+
+*this* context for Mesh for chaining.
+
 ## _setSegment( `segment`, `state` )_
 
 Assign the current segment or toggle a segment state. Segmentation allows you to assign individual faces to segments; they can be set to enabled or disabled at any time to show/hide them during rendering operations.  Segments provide a high-performance way for you to mask, animate, handle partial visibility (BSP) or otherwise hide parts of the mesh with minimal performance impact.
