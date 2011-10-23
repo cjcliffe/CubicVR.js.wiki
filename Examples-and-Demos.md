@@ -69,6 +69,22 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/basic/sphere_map.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/basic/sphere_map.html)
 <br clear=left /><br/>
+<img alt="Catmull-clark" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/subdivision/catmull-clark.png" align="left" /> ⌘ **Built-in Catmull-Clark subdivision**
+
+    Example of using Catmull-Clark subdivision (Mesh.subdivide) to
+    subdivide a simple cube (8 point) and lathe mesh (12x24 points x,y)
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/subdivision/catmull-clark.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/subdivision/catmull-clark.html)
+<br clear=left /><br/>
+<img alt="Subdivision beveled cube" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/subdivision/beveled_cube.png" align="left" /> ⌘ **Using regular and Catmull-Clark subdivision to make a beveled cube**
+
+    Example of using Catmull-Clark coupled with regular subdivision
+    to bevel a cube. Point colors and U,V are handled automatically.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/subdivision/beveled_cube.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/subdivision/beveled_cube.html)
+<br clear=left /><br/>
 <img alt="Per-SceneObject Mesh material instances" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/basic/material_instances.png" align="left" /> ⌘ **Material Instances**
 
     Multiple SceneObjects using the same Mesh allowing each to have 
