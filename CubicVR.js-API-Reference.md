@@ -15,15 +15,9 @@
 * [[start]]
 * [[init]]
 * [[get]]
-* [[getCanvas]]
-* [[setFixedSize]]
 * [[addResizable]]
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
-* [[setDefaultFilter]]  
-* [[setSoftShadows]]
-* [[setCanvasSizeFactor]]
-* [[setQuality]]
 * [[registerEvent]]
 
 
