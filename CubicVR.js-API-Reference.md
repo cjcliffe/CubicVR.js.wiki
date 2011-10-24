@@ -15,7 +15,7 @@
 * [[start]]
 * [[init]]
 * [[get]]
-* [[addResizable]]
+* [[addResizeable]]
 * [[setGlobalAmbient]]
 * [[setGlobalDepthAlpha]]
 * [[registerEvent]]
