@@ -12,6 +12,7 @@
 
 ### Global functions:
 
+* [[start]]
 * [[init]]
 * [[get]]
 * [[getCanvas]]
