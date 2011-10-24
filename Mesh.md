@@ -165,7 +165,7 @@ Calculate all the [[Face]] normals for the current mesh, note this does not calc
 
 ## _triangulateQuads()_
 
-Split any quads in the mesh into triangles; an additional trangle face will be added for each quad.
+Split any quads in the mesh into triangles; an additional triangle face will be added for each quad.
 
 **Returns**:
 
