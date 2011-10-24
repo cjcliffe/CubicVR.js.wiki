@@ -4,7 +4,7 @@ CubicVR.init provides a simple way to get your WebGL context and CubicVR.js inte
   
 Note that `core_vs` and `core_fs` are typically left undefined as they will be automatically bundled with CubicVR.js when consolidated or minified.  While in expanded form the paths to the core shaders will be determined automatically based on the inclusion of CubicVR.js.  
   
-If a canvas is not provided a full-browser one will be created for you with resize support.  To add any object that has a `.resize(x,y)` method to the resize call just use `CubicVR.addResizable(object)`.  Most relevant objects such as [[Scene]], [[Layout]], [[Camera]], [[PostProcessingChain]] and more already support being added to the global-resize list.  
+If a canvas is not provided a full-browser one will be created for you with resize support.  To add any object that has a `.resize(x,y)` method to the resize call just use `CubicVR.[[addResizeable]](object)`.  Most relevant objects such as [[Scene]], [[Layout]], [[Camera]], [[PostProcessingChain]] and more already support being added to the global-resize list.  
   
 ## _CubicVR.init( `canvas`, `core_vs`, `core_fs` )_
 
