@@ -10,7 +10,7 @@ If a canvas is not provided a full-browser one will be created for you with resi
 
 **Parameters**:
 
-* `canvas` (optional) : This can be the ID of an existing canvas in the format `"#idname"` or optionally if left undefined or null will create it's own full-browse canvas.  
+* `canvas` (optional) : This can be the ID of an existing canvas in the format `"#idname"` or optionally if left undefined or null will create it's own full-browser canvas.  
 * `core_vs` (optional) : This can be the path to the core vertex shader, if left undefined or null the default path will be determined automatically.  
 * `core_fs` (optional) : This can be the path to the core fragment shader, if left undefined or null the default path will be determined automatically.  
 
