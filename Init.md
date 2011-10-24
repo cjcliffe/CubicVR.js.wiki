@@ -86,6 +86,8 @@ Configure the default rendering quality.  By default CubicVR.js will use `"high"
   
 Each setting includes an internal registry of available features that are flagged on and off, if you wish to create and use a custom feature set for your application examine the available configurations in CubicVR.js source.  Custom Shaders that intend to run in various quality levels should also be tested to ensure they aren't using features or values that are unavailable at that level.  
   
+Note that enabling a lower quality will actually assist by skipping the loading of various textures intended for parallax, normal, reflection, etc.  So be aware of this if you're expecting them to be there at a lower quality setting.  
+  
 **Parameters**:
 
 * `quality` : Either `"low"`, `"medium"` or `"high"`.  Default: `"high"`.  
