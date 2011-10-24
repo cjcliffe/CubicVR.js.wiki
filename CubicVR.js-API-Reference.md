@@ -32,7 +32,6 @@
 ### Geometry and Scene loaders:
 
 * [[loadCollada]]  
-* [[loadMesh]] 
 
 ### Direct [[Mesh]] rendering:
 
