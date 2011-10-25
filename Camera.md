@@ -2,29 +2,30 @@
 
 The Camera class represents a camera, typically used in a [[Scene]].  By default [[Scene]] includes a camera of ` Scene.camera `.
 
-## Constructor:
-
-## _Camera( `width`, `height`, `fov`, `nearclip`, `farclip` )_
-
+## _Camera( `obj_init` )_
+**Note _Camera( `width`, `height`, `fov`, `nearclip`, `farclip` )_** will be deprecated.  
+  
 **Parameters**:
 
-* `width` (optional) : Width of the viewport, typically canvas.width. default: ` 512 `
-* `height` (optional) :  Height of the viewport, typically canvas.height. default: ` 512 `
-* `fov` (optional) :  Field of View, specified in degrees.
-* `nearclip` (optional) : Near clipping plane, pixels closer than this will be discarded.
-* `farclip` (optional) : Far clipping plane, pixels further than this will be discarded.
+```js
+var myCamera = new Camera({
+    width: 512,     // Width of the viewport, typically canvas.width.
+    height: 512,    // Height of the viewport, typically canvas.height.
+    fov: 60.0,      // Field of View, specified in degrees.
+    nearclip: 0.1,  // Near clipping plane, pixels closer than this will be discarded.
+    farclip: 400,   // Far clipping plane, pixels further than this will be discarded.
+    parent: null,   // SceneObject to parent to, all positions become relative to the SceneObject.
+    position: [0.0, 0.0, 0.0],  // Starting position of the camera.
+    rotation: [0.0, 0.0, 0.0],  // Starting rotation for the camera (un-targeted only).
+    target: [0.0, 0.0, 0.0],    // Starting position for the camera target.
+    targeted: true              // Whether or not this camera is targeted.
+});
+```
+  
+You can set most parameters directly on the camera if they do not have an available function yet (position, rotation, etc).  
 
-## Structure:
-
-* _Camera_
-    * `position` : position, default ` [0.0, 0.0, 0.0] `
-    * `rotation` : rotation, default ` [0.0, 0.0, 0.0] `
-    * `target` : target point, default ` [0.0, 0.0, 0.0] `
-    * `targeted` : targeted? default ` true `
-    * `nearclip` : near clipping plane, default ` 0.1 `
-    * `farclip` : far clipping plane, default ` 400.0 `
-    * `fov` : field of view, in degrees, default ` 60.0 `
-
+Note the camera can also be specified via CubicVR.[[get]] functionality.  
+  
 ## Methods:
 
 ## _setTargeted( `targeted` )_
