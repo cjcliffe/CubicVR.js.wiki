@@ -8,7 +8,7 @@ The Camera class represents a camera, typically used in a [[Scene]].  By default
 **Parameters**:
 
 ```js
-var myCamera = new Camera({
+var myCamera = new CubicVR.Camera({
     width: 512,     // Width of the viewport, typically canvas.width.
     height: 512,    // Height of the viewport, typically canvas.height.
     fov: 60.0,      // Field of View, specified in degrees.
