@@ -137,6 +137,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/definitions/definitions_scene.html)  
  → [Link to XML Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/definitions/definitions_scene_xml.html)  
 <br clear=left /><br/>
+<img alt="PDF Gallery" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/pdf/pdf_gallery.png" align="left" /> ⌘ **PDF Browser**
+
+    A simple example using the PDF class and some mesh panels
+    to create a cool PDF browser.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/pdf/pdf_gallery.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/pdf/pdf_gallery.html)
+<br clear=left /><br/>
 <img alt="Motion" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/motion/cube_animate.png" align="left" /> ⌘ **Animation with the Motion class**
 
     Using the [[Motion]] class to apply animation to a [[SceneObject]].
@@ -151,6 +159,22 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/custom_shader/basic_test.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/custom_shader/basic_test.html)
+<br clear=left /><br/>
+<img alt="Dynamic VBO" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/vbo_dynamic/wobbly_cube.png" align="left" /> ⌘ **Dynamic VBO: Wobbly Cube**
+
+    Example of manipulating the vertex buffer (points and normals) after the
+    object has been compiled.  A simple sin/cos is applied to the vertices.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/vbo_dynamic/wobbly_cube.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/vbo_dynamic/wobbly_cube.html)
+<br clear=left /><br/>
+<img alt="Dynamic VBO" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/vbo_dynamic/wave_pool.png" align="left" /> ⌘ **Dynamic VBO: Wave Pool**
+
+    Applying a simple wave pool simulation to the surface of a landscape
+    using dynamic VBO support.  Interaction via mouse movement.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/vbo_dynamic/wave_pool.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/vbo_dynamic/wave_pool.html)
 <br clear=left /><br/>
 <img alt="Custom Shader Material with perlin noise" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/custom_shader/noise.png" align="left" /> ⌘ **CustomShader Material with Perlin noise**
 
@@ -233,6 +257,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/collada/sketchup.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/collada/sketchup.html)
 <br clear=left /><br/>
+<img alt="Vehicle" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/vehicle/vehicle.png" align="left" /> ⌘ **COLLADA Vehicle**
+
+    Example of loading a vehicle from a COLLADA file and applying
+    some environment mapping and a cube map backdrop.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/vehicle/vehicle.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/vehicle/vehicle.html)
+<br clear=left /><br/>
 <img alt="COLLADA - Wall smash baked physics" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/collada/wall_smash.png" align="left" /> ⌘ **COLLADA - Baked Physics**
 
     Example of using a COLLADA file created by baking the result of a 
@@ -240,6 +272,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/collada/wall_smash.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/collada/wall_smash.html)
+<br clear=left /><br/>
+<img alt="COLLADA - Wall smash baked physics with subdivision" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/subdivision/wall_smash.png" align="left" /> ⌘ **COLLADA - Applying subdivision to existing meshes**
+
+    Example of the wall smash animation example with catmull-clark
+    and regular subdivision applied to smooth out the meshes.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/subdivision/wall_smash.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/subdivision/wall_smash.html)
 <br clear=left /><br/>
 <img alt="COLLADA - Wall smash camera attached" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/collada/wall_smash_cam_attach.png" align="left" /> ⌘ **COLLADA - Camera attachment**
 
