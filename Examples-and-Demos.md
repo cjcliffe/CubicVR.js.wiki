@@ -152,14 +152,6 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/motion/cube_animate.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/motion/cube_animate.html)
 <br clear=left /><br/>
-<img alt="Basic Custom Shader Material" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/custom_shader/basic_test.png" align="left" /> ⌘ **Basic CustomShader Material**
-
-    A simple CustomShader GLSL Material that performs a transform and adds
-    some surface color to the base material.
-
- → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/custom_shader/basic_test.html)  
- → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/custom_shader/basic_test.html)
-<br clear=left /><br/>
 <img alt="Dynamic VBO" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/vbo_dynamic/wobbly_cube.png" align="left" /> ⌘ **Dynamic VBO: Wobbly Cube**
 
     Example of manipulating the vertex buffer (points and normals) after the
@@ -175,6 +167,14 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/vbo_dynamic/wave_pool.html)  
  → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/vbo_dynamic/wave_pool.html)
+<br clear=left /><br/>
+<img alt="Basic Custom Shader Material" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/custom_shader/basic_test.png" align="left" /> ⌘ **Basic CustomShader Material**
+
+    A simple CustomShader GLSL Material that performs a transform and adds
+    some surface color to the base material.
+
+ → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/custom_shader/basic_test.html)  
+ → [Link to Source](https://github.com/cjcliffe/CubicVR.js/blob/master/samples/custom_shader/basic_test.html)
 <br clear=left /><br/>
 <img alt="Custom Shader Material with perlin noise" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/custom_shader/noise.png" align="left" /> ⌘ **CustomShader Material with Perlin noise**
 
