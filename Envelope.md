@@ -13,14 +13,14 @@ The Envelope class provides a generic way to create and evaluate simple or compl
 **Object Constructor**:
 
 * *init*
-  * `in_behavior` : Input behavior (before envelope start) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
-  * `out_behavior` : Output behavior (after envelope end) from [[enums]] for this curve, default: ` enums.envelope.behavior.CONSTANT `.
-     * ` enums.envelope.behavior.RESET ` : reset to 0
-     * ` enums.envelope.behavior.CONSTANT ` : maintain values
-     * ` enums.envelope.behavior.REPEAT ` : repeat
-     * ` enums.envelope.behavior.OSCILLATE ` : oscillate or "ping-pong"
-     * ` enums.envelope.behavior.OFFSET ` : offset repeat (accumulate loop offsets)
-     * ` enums.envelope.behavior.LINEAR ` : continue indefinitely at the incoming/outing tangents
+  * `in_behavior` : Input behavior (before envelope start) from [[enums]] for this curve, default: `"constant"`.
+  * `out_behavior` : Output behavior (after envelope end) from [[enums]] for this curve, default: `"contant"`.
+     * `"reset"` : reset to 0
+     * `"constant"` : maintain values
+     * `"repeat" ` : repeat
+     * `"oscillate"` : oscillate or "ping-pong"
+     * `"offset"` : offset repeat (accumulate loop offsets)
+     * `"linear"` : continue indefinitely at the incoming/outing tangents
 
 ## Methods:
 
@@ -35,13 +35,13 @@ Add a new key frame to the Envelope.
 * `key_init` (optional) : An object constructor representing the new key structure/options.
   * `time`: Time of keyframe to insert.
   * `value`: Value of key.
-  * `shape`: one of the following [[enums]], default ` enums.envelope.shape.TCB `:
-     * ` enums.envelope.shape.TCB ` : Tension / Continuity / Bias
-     * ` enums.envelope.shape.HERM ` : Hermite
-     * ` enums.envelope.shape.BEZ2 ` : 2D Bezier
-     * ` enums.envelope.shape.LINE ` : Linear
-     * ` enums.envelope.shape.STEP ` : Step (constant)
-     * ` enums.envelope.shape.BEZI ` : 1D Bezier
+  * `shape`: one of the following [[enums]], default `"tcb"`:
+     * `"tcb"` : Tension / Continuity / Bias
+     * `"herm"` : Hermite
+     * `"bez2"` : 2D Bezier
+     * `"line"` : Linear
+     * `"step"` : Step (constant)
+     * `"bezi"` : 1D Bezier
   * `tension`: If using TCB shape, tension value.
   * `continuity`: If using TCB shape, continuity value.
   * `bias`: If using TCB shape, bias value.
