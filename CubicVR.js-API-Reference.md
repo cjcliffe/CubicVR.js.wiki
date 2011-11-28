@@ -39,6 +39,7 @@
 
 ### Mesh and Material classes:
 
+* [[CustomShader]]
 * [[Face]]
 * [[Material]]
 * [[Mesh]]
