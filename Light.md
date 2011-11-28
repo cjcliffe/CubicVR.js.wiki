@@ -4,28 +4,26 @@ The Light class represents a light for use in a [[Scene]] or as a parameter to [
 
 ## Constructor:
 
-## _Light( `light_type`, `lighting_method` )_
+## _Light( `obj_init` )_
 
 **Parameters**:
 
-* `light_type` : The light type (see setType() for options), or an object constructor.  The object constructor parameters are equivalent to the object structure, default: [` enums.light.type.POINT `](enums).
-* `lighting_method` : The light method, see setMethod() for options, default: [` enums.light.method.DYNAMIC `](enums)
-
-**Object Constructor**:  
-
-* *light_type* init object
-  * `type` : Light type, see setType() for options, default: ` enums.light.type.POINT `
-  * `method` : Light management method, see setMethod() for options, default: ` enums.light.method.DYNAMIC `
-  * `diffuse` : Diffuse Light color, default: ` [1.0,1.0,1.0] `
-  * `specular` : Specular Light color, default: ` [0.1, 0.1, 0.1] `
-  * `intensity` : Light intensity, default: ` 1.0 `
-  * `position` : Light position in the world, default: ` [0.0,0.0,0.0] `
-  * `direction` : Light direction (vector) for directional lights, default: ` [0.0,0.0,0.0] `
-  * `distance` : Maximum light distance for point lights, default: ` 10.0 `
-  * `cutoff` : For spotlight types this is the cut-off angle of the cone, default: ` 60.0 `
-  * `mapRes` : Shadow resolution when using a shadowed light of type ` SPOT_SHADOW ` or ` SPOT_SHADOW_PROJECTOR ` or ` AREA `, default: ` 512 `
-  * `areaAxis` : When using light type ` AREA ` it specifies the "angle" of the sun from [North/South, East/West]. default: ` [1.0, 1.0] `
-  * `projector` : Projector texture used for a light of type ` SPOT_SHADOW_PROJECTOR `, default: ` null `
+```js
+   var myLight = new CubicVR.Light({
+        type: "point",            // Light type, see setType() for options.
+        method: "dynamic",        // Light management method, see setMethod() for options.
+        position:  [0.0,0.0,0.0], // Light position in the world.
+        direction: [0.0,0.0,0.0], // Light direction (vector) for directional lights.
+        diffuse:  [1.0,1.0,1.0],  // Diffuse Light color.
+        specular: [0.1,0.1,0.1],  // Specular Light color.
+        intensity: 1.0,           // Light intensity.
+        distance: 10.0,           // Maximum light distance for point lights.
+        cutoff: 60.0,             // For spotlight types this is the cut-off angle of the cone.
+        mapRes: 512,              // Shadow resolution when using a shadowed light type.
+        areaAxis: [1.0, 1.0],     // With `"area"` light it sets the angle of the sun [North/South, East/West].
+        projector: null           // Projector texture used for a light of type `"spot_shadow_projector"`.
+    });
+```
 
 ## Methods:
 
@@ -36,12 +34,12 @@ Set the light type.
 **Parameters**:
 
 * `light_type` : An [enum](enums) representing the light type, one of:  
-  * `enums.light.type.POINT` : A point light, uses ` Light.distance ` for maximum range.
-  * `enums.light.type.DIRECTIONAL` : A directional light with infinite distance, uses ` Light.direction ` vector for direction.
-  * `enums.light.type.SPOT` : Spotlight
-  * `enums.light.type.SPOT_SHADOW` : Shadowed Spotlight
-  * `enums.light.type.SPOT_SHADOW_PROJECTOR` : Shadowed Spotlight /w projective texture
-  * `enums.light.type.AREA` : Area light
+  * `"point"` : A point light, uses ` Light.distance ` for maximum range.
+  * `"directional"` : A directional light with infinite distance, uses ` Light.direction ` vector for direction.
+  * `"spot"` : Spotlight
+  * `"spot_shadow"` : Shadowed Spotlight
+  * `"spot_shadow_projector"` : Shadowed Spotlight /w projective texture
+  * `"area"` : Area light
 
 **Returns**:
 
@@ -54,8 +52,8 @@ Set the method of the light, either static or dynamic.  Static lights have addit
 **Parameters**:
 
 * `method` : An [enum](enums) representing the light method, one of:
-  * `enums.light.method.DYNAMIC`
-  * `enums.light.method.STATIC`
+  * `"dynamic"`
+  * `"static"`
 
 **Returns**:
 
@@ -168,8 +166,8 @@ _From [samples/basic/materials.html](https://github.com/cjcliffe/CubicVR.js/blob
 ```javascript
 // ...
 var light = new CubicVR.Light({
-   type: CubicVR.enums.light.type.POINT,
-   method: CubicVR.enums.light.method.DYNAMIC,
+   type: "point",
+   method: "dynamic",
    diffuse: [1,1,1],
    specular: [1,1,1],
    position: [0,5,-2],
