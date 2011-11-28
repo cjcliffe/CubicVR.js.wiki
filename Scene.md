@@ -1,19 +1,28 @@
 # CubicVR.Scene
 
+## _Scene( obj_init )_
+
+*Note that _Scene( width, height, fov, nearclip, farclip, octree )_ may be deprecated*
+
+
 The Scene class is used to represent a collection of [[SceneObject]] objects that compose a scene.  Scene handles transforming, rendering, motion application and more.
 
-## Constructor:
-
-## _Scene( width, height, fov, nearclip, farclip, octree )_
-
-**Parameters**:
-
-* `width` (optional) : Width of the viewport, typically canvas.width. default: ` 512 `
-* `height` (optional) :  Height of the viewport, typically canvas.height. default: ` 512 `
-* `fov` (optional) :  Field of View, specified in degrees.
-* `nearclip` (optional) : Near clipping plane, pixels closer than this will be discarded.
-* `farclip` (optional) : Far clipping plane, pixels further than this will be discarded.
-* `octree` (optional) : A [[Octree]], if supplied will be used for visibility culling during render().
+```js
+var myScene = new CubicVR.Scene({
+    camera: {           // Specify a camera, a default one is provided otherwise.
+        width: 512,     
+        height: 512,
+        fov: 60,
+        nearclip: 0.1,
+        farclip: 400,
+     },
+     sceneObjects: null, // An array of [[SceneObject]] objects to bind to the scene.
+     lights: null,       // An array of [[Light]] objects to bind to the scene.
+     octree: null,       // An octree to bind to the scene for visibility use.
+     skybox: null,       // A skybox image/texture to use.
+     wireframe: null     // Set true to enable wireframe rendering by default (for meshes with edges built)
+});
+```
 
 ## Methods:
 
@@ -164,9 +173,21 @@ Evaluate any motion controllers to the given *time_index* in seconds and apply r
 
 none
 
--## _render()_
+## _render( options )_
 
 Render the scene from the current ` Scene.camera ` point of view.
+
+**Parameters**:
+
+* `options` : Optional rendering parameters such as supplying a post-process chain.
+
+```js
+    var options = {
+        postProcess: myPostProcessChain,    // Supply a PostProcessChain to render directly to it.
+        postBuffer: false                   // 'false' to clear the PostProcess before render, 'true' to keep it
+    };
+```
+
 
 **Returns**:
 
