@@ -14,7 +14,7 @@ The Envelope class provides a generic way to create and evaluate simple or compl
 
 * *init*
   * `in_behavior` : Input behavior (before envelope start) from [[enums]] for this curve, default: `"constant"`.
-  * `out_behavior` : Output behavior (after envelope end) from [[enums]] for this curve, default: `"contant"`.
+  * `out_behavior` : Output behavior (after envelope end) from [[enums]] for this curve, default: `"constant"`.
      * `"reset"` : reset to 0
      * `"constant"` : maintain values
      * `"repeat" ` : repeat
