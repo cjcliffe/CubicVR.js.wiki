@@ -195,7 +195,7 @@ A collection of samples and demonstrations currently within the CubicVR GitHub r
 <br clear=left /><br/>
 <img alt="Rendering a scene to a texture" src="http://cjcliffe.github.com/CubicVR.js/samples_thumb/camera/renderscenetexture.png" align="left" /> ⌘ **Rendering a Scene to a Texture**
 
-    Example of rendering a sceen off-screen to another texture and using
+    Example of rendering a scene off-screen to another texture and using
     that texture in the final render.
 
  → [Link to Example](http://cjcliffe.github.com/CubicVR.js/cubicvr/samples/camera/renderscenetexture.html)  
