@@ -6,11 +6,10 @@
 ### Video / Interactive Tutorials
   * [Blender to WebGL using CubicVR.js (by Al MacDonald)](http://f1lt3r.com/blender-to-webgl/)
 
-### Basic Tutorials
-  * Cube
-  * Cube /w Scene
-  * Cube /w Scene and MouseNavigationController
-  * Primitives
+### Guide
+  * [Getting Started](wiki/guide-GettingStarted)
+  * [Basic Scene, Primitives and Materials](wiki/guide-Basics)
+  * [Using the Mesh class](wiki/guide-Mesh)
 
 ## Reference:
 
