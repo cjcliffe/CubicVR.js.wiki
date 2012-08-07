@@ -4,6 +4,8 @@
 
 With CubicVR.js there are several options for initialisation, including pre-existing and multiple targets; but the simplest way to get a 3d context up and running is via the CubicVR.start() command.  The path_to can be the path to the minified/bundled build or github repository root.
 
+*Note if you have python installed on your system you can run `make testserver` in the CubicVR.js repository root to start a test server that defaults to `http://localhost:9914/`.  This will provide a simple web server to avoid local file access errors.*
+
 ```html
 <!DOCTYPE html>
 <html>  
