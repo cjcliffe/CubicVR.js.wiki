@@ -6,8 +6,7 @@ With CubicVR.js there are several options for initialisation, including pre-exis
 
 ```html
 <!DOCTYPE html>
-<html>
-    
+<html>  
     <head>
         <title>My Project</title>
         <script src="path_to/CubicVR.js" type="text/javascript"></script>
