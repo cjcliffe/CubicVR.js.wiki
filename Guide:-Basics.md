@@ -28,7 +28,7 @@ To begin here's the result of the [Getting Started](./Guide:-Getting-Started) gu
 
 ## Construct a Scene
 
-Now we take the webGLStart() and add a simple scene with a box at `[x, y, z]` of `[0,0,0]` and a point light at `[1.0, 1.5, -2.0]` with the camera at `[1.0, 1.0, -1.0]` which is looking at `[0.0, 0.0, 0.0]`. 
+Now we take the `webGLStart(...)` function and add a simple scene with a box at `[x, y, z]` of `[0,0,0]` and a point light at `[1.0, 1.5, -2.0]` with the camera at `[1.0, 1.0, -1.0]` which is looking at `[0.0, 0.0, 0.0]`. 
 
 *Note that `x,y,z` coordinates are always an array of 3 floats where `x` is `[0]`, `y` is `[1]` and `z` is `[2]` respectively.  The coordinate system in CubicVR.js is right-handed with positive X facing right, positive Y facing up and positive Z facing out of the screen when viewing X/Y.*
 
