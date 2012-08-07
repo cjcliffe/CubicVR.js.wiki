@@ -79,7 +79,8 @@ function webGLStart(gl,canvas) {
 
 ```
 
-And with just that, we now have a simple grey point-light cube on a black backdrop.  Now we'll break down the scene constructor and see what happened there, and what else can be done.
+And with just that, we now have a simple grey point-light cube on a black backdrop.  Next we'll break down the scene constructor and see what happened there.
+
 
 ## Breaking it Down
 
