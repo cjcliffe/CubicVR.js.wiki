@@ -79,7 +79,7 @@ function webGLStart(gl,canvas) {
 
 And with just that, we now have a simple grey point-light cube on a black backdrop.  Now we'll break down the scene constructor and see what happened there, and what else can be done.
 
-## Breaking it down (WIP)
+## Breaking it down
 
 The first portion of the CubicVR.Scene constructor specifies a camera.  The camera is named `"the_camera"` and has a field of view of `60` degrees, a position of `[1.0, 1.0, -1.0]` and a target of `[0, 0, 0]`.  We also supply the width and height of the canvas so that the aspect ratio can be calculated appropriately.  
 
