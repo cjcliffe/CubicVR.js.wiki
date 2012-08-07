@@ -1,6 +1,6 @@
 #Getting Started
 
-## Setting up the canvas.
+## Setting up the Canvas.
 
 With CubicVR.js there are several options for initialisation, including pre-existing and multiple targets; but the simplest way to get a 3d context up and running is via the CubicVR.start() command.  The path_to can be the path to the minified/bundled build or github repository root.
 
