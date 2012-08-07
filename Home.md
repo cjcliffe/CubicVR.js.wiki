@@ -7,9 +7,9 @@
   * [Blender to WebGL using CubicVR.js (by Al MacDonald)](http://f1lt3r.com/blender-to-webgl/)
 
 ### Guide
-  * [Getting Started](wiki/guide-GettingStarted)
-  * [Basic Scene, Primitives and Materials](wiki/guide-Basics)
-  * [Using the Mesh class](wiki/guide-Mesh)
+  * [Getting Started](wiki/Guide:-Getting-Started)
+  * [Basic Scene, Primitives and Materials](wiki/Guide:-Basics)
+  * [Using the Mesh class](wiki/Guide:-Mesh)
 
 ## Reference:
 
