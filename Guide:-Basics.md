@@ -28,9 +28,9 @@ To begin here's the result of the [Getting Started](./Guide:-Getting-Started) gu
 
 Now we add a simple scene with a box at `[x, y, z]` of `[0,0,0]` and a point light at `[1.0, 1.5, -2.0]` with the camera at `[1.0, 1.0, -1.0]` which is looking at `[0.0, 0.0, 0.0]`. 
 
-Note that `x,y,z` coordinates are always an array of 3 floats where `x` is `[0]`, `y` is `[1]` and `z` is `[2]` respectively.  The coordinate system in CubicVR.js is right-handed with positive X facing right, positive Y facing up and positive Z facing out of the screen when viewing X/Y.
+*Note that `x,y,z` coordinates are always an array of 3 floats where `x` is `[0]`, `y` is `[1]` and `z` is `[2]` respectively.  The coordinate system in CubicVR.js is right-handed with positive X facing right, positive Y facing up and positive Z facing out of the screen when viewing X/Y.*
 
-To prepare a scene with a simple scene constructor, we add the init code before the MainLoop since it only needs to be set once:
+To prepare a scene with a simple scene constructor, we add the init code before the MainLoop since it only needs to be done once:
 
 ```js
 
@@ -76,9 +76,16 @@ function webGLStart(gl,canvas) {
 }
 
 ```
+
 And with just that, we now have a simple grey point-light cube on a black backdrop.  Now we'll break down the scene constructor and see what happened there, and what else can be done.
 
 ### Breaking it down (WIP)
+
+The first portion of the CubicVR.Scene constructor specifies a camera.  The camera is named `"the_camera"` and has a field of view of `60` degrees, a position of `[1.0, 1.0, -1.0]` and a target of `[0, 0, 0]`.  We also supply the width and height of the canvas so that the aspect ratio can be calculated appropriately.  
+
+The first camera supplied will become the default camera for the scene until you choose to change it by passing a camera or camera name to `scene.setCamera("another_camera")`.
+
+*You can set the aspect of your choosing with `CubicVR.setFixedAspect(aspect)` where `aspect` is typically `view_width/view_height` to fix the aspect to that of a specific resolution.  Note this must be done before the call to `CubicVR.start(...)` to create an appropriately sized canvas unless you force a browser resize event, using `CubicVR.init()` may be preferable in that case.*
 
 ```js
 
@@ -87,23 +94,33 @@ And with just that, we now have a simple grey point-light cube on a black backdr
         camera: {
             name: "the_camera",
             fov: 60.0,
-            position: [1.0,1.0,-1.0],
-            lookat: [0.0,0.0,0.0],
+            position: [1.0, 1.0, -1.0],
+            lookat: [0.0, 0.0, 0.0],
             width: canvas.width,
             height: canvas.height,
         }, 
 ```
+
+Next item in the constructor is the light.  It's a simple point light named `"the_light"` and is situated at position `[1.0, 1.5, -2.0]`.  By default the light will be a soft white with a maximum radius (distance) of `10`.  
+
 ```js
         light: {
             name: "the_light",
             type: "point",
-            position: [1.0,1.5,-2.0]
+            position: [1.0, 1.5, -2.0]
         },
 ```
+
+Next up in the constructor is the cube, this one is actually a recursive construction in which the `CubicVR.SceneObject` will pass the constructor along to a new `CubicVR.Mesh` to construct the requested primitive.  The box is named `"the_box"` and is positioned at `[0.0, 0.0, 0.0]` (which you'll note is also the camera's target).  
+
+The Mesh is recursively instructed to construct a primitive of type `"box"` (or cube) with a size of `1.0`.  Finally the mesh is told to `compile: true` the resulting primitives as we're finished constructing the mesh and want to compile and upload it to the GPU for rendering.
+
+Note that there is no material yet, and if no light was provided to the scene the cube would appear as an ambient lit grey polygon blob with no definition as there is no texture or other material applied yet..
+
 ```js
         sceneObject: {
             name: "the_box",
-            position: [0.0,0.0,0.0],
+            position: [0.0, 0.0, 0.0],
             mesh: {
                 primitive: {
                     type: "box",
@@ -114,3 +131,28 @@ And with just that, we now have a simple grey point-light cube on a black backdr
         }
     });
 ```
+
+Next we have a few additions, one to MainLoop and one regarding the resize of the camera.  The addResizeable(object) command simply adds any object passed with a resize(x,y) member function to an internal list that will be updated any time the browser dimensions change.  
+
+This prevents the aspect from skewing when using the default full-screen setup (without fixed aspect).
+
+```js
+
+    // Add the default scene camera to the resize list to update on browser resize
+    CubicVR.addResizeable(scene.getCamera());
+
+```
+
+Finally we need to add the command to actually draw something to the canvas.  To do that simply add the scene's `render()` call to the inner MainLoop function.
+
+```js
+
+    // Start our main drawing loop, it provides a timer and the gl context as parameters
+    CubicVR.MainLoop(function(timer, gl) {
+        // perform any per-frame operations here
+        // perform any drawing operations here
+        scene.render();
+    });
+
+```
+
