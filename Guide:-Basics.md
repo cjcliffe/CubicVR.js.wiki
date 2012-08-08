@@ -184,3 +184,4 @@ Finally we need to add the command to actually draw something to the canvas.  To
 Now that the basics of procedural scene construction are handled you're ready to add some life to the scene via lighting, materials and textures.  
 
 To continue check out: [Materials and Lighting](./Guide:-Materials and Lighting).
+<br/><br/><br/><br/>
