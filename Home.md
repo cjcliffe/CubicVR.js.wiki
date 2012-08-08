@@ -9,7 +9,8 @@
 
 ### Guide
   * [Getting Started](wiki/Guide:-Getting-Started)
-  * [Basic Scene, Primitives and Materials](wiki/Guide:-Basics)
+  * [Basic Scene Construction and Primitives](wiki/Guide:-Basics)
+  * [Materials and Lighting](wiki/Guide:-Materials and Lighting)
   * [Using the Mesh class](wiki/Guide:-Mesh)
 
 ### Video / Interactive Tutorials
