@@ -61,5 +61,5 @@ function webGLStart(gl,canvas) {
 
 After adding the MainLoop call it will now show a black canvas.  Each frame the screen is cleared to the 'clear color' which represents what color should be used for the background each frame; the default clear color is black `[0.0, 0.0, 0.0, 1.0]`.  You can set the clear color using `gl.clearColor(r, g, b, a);` during initialisation to set it to anything else (r,g,b,a value range 0.0-1.0).
 
-With the render loop added the project is now ready to go; to find out what to do next check out the [Basic Scene, Primitives and Materials](./Guide:-Basics)
+With the render loop added the project is now ready to go; to find out what to do next check out the: [Basic Scene, Primitives and Materials](./Guide:-Basics)
 <br/><br/><br/><br/>
