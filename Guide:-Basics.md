@@ -1,6 +1,6 @@
-#Basic Scene, Primitives and Materials
+#Basic Scene Construction and Primitives
 
-## Starter Document
+## Starter document
 
 To begin here's the result of the [Getting Started](./Guide:-Getting-Started) guide as a starting point:
 
@@ -82,7 +82,7 @@ function webGLStart(gl,canvas) {
 And with just that, we now have a simple grey point-light cube on a black backdrop.  Next we'll break down the scene constructor and see what happened there.
 
 
-## Breaking it Down
+## Breaking it down
 
 The first portion of the CubicVR.Scene constructor specifies a camera.  The camera is named `"the_camera"` and has a field of view of `60` degrees, a position of `[1.0, 1.0, -1.0]` and a target of `[0, 0, 0]`.  We also supply the width and height of the canvas so that the aspect ratio can be calculated appropriately.  
 
@@ -159,3 +159,28 @@ Finally we need to add the command to actually draw something to the canvas.  To
 
 ```
 
+***
+
+##WIP
+
+##Breaking it down even more
+
+*Demonstrate deconstructing the constructor into individual objects and manually assembling the scene*
+
+##Doing more
+
+*Demonstrate adding additional lights and primitives to the constructor*
+
+##Making it external
+
+*Demonstrate taking the constructors from the previous examples and loading them from external files*
+
+##Using XML resources
+
+*Show the 1-1 equivalence between the JSON and XML constructor format, explain BF-JSON and how it's used throughout the XML process*
+
+##Moving on
+
+Now that the basics of procedural scene construction are handled you're ready to add some life to the scene via lighting, materials and textures.  
+
+To continue check out: [Materials and Lighting](wiki/Guide:-Materials and Lighting).
