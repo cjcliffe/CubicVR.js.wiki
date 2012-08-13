@@ -32,7 +32,7 @@ Now we take the `webGLStart(...)` function and add a simple scene with a box at 
 
 *Note that `x,y,z` coordinates are always an array of 3 floats where `x` is `[0]`, `y` is `[1]` and `z` is `[2]` respectively.  The coordinate system in CubicVR.js is right-handed with positive X facing right, positive Y facing up and positive Z facing out of the screen when viewing X/Y.*
 
-We add the init code before the MainLoop since it only needs to be done once:
+We add the init code before the [[MainLoop]] since it only needs to be done once:
 
 ```js
 
@@ -79,12 +79,12 @@ function webGLStart(gl,canvas) {
 
 ```
 
-And with just that, we now have a simple grey point-light cube on a black backdrop.  Next we'll break down the scene constructor and see what happened there.
+And with just that, we now have a simple grey point-lit cube on a black backdrop.  Next we'll break down the scene constructor and see what happened there.
 
 
 ## Breaking it down
 
-The first portion of the CubicVR.Scene constructor specifies a camera.  The camera is named `"the_camera"` and has a field of view of `60` degrees, a position of `[1.0, 1.0, -1.0]` and a target of `[0, 0, 0]`.  We also supply the width and height of the canvas so that the aspect ratio can be calculated appropriately.  
+The first portion of the [[Scene]] constructor specifies a [[Camera]].  The camera is named `"the_camera"` and has a field of view of `60` degrees, a position of `[1.0, 1.0, -1.0]` and a target of `[0, 0, 0]`.  We also supply the width and height of the canvas so that the aspect ratio can be calculated appropriately.  
 
 The first camera supplied will become the default camera for the scene until you choose to change it by passing a camera or camera name to `scene.setCamera("another_camera")`.
 
@@ -104,7 +104,7 @@ The first camera supplied will become the default camera for the scene until you
         }, 
 ```
 
-Next item in the constructor is the light.  It's a simple point light named `"the_light"` and is situated at position `[1.0, 1.5, -2.0]`.  By default the light will be a soft white with a maximum radius (distance) of `10`.  
+Next item in the constructor is the [[Light]].  It's a simple point light named `"the_light"` and is situated at position `[1.0, 1.5, -2.0]`.  By default the light will be a soft white with a maximum radius (distance) of `10`.  
 
 ```js
         light: {
@@ -116,7 +116,7 @@ Next item in the constructor is the light.  It's a simple point light named `"th
 
 Next up in the constructor is the cube, this one is actually a recursive construction in which the `CubicVR.SceneObject` will pass the constructor along to a new `CubicVR.Mesh` to construct the requested primitive.  The box is named `"the_box"` and is positioned at `[0.0, 0.0, 0.0]` (which you'll note is also the camera's target).  
 
-The Mesh is recursively instructed to construct a primitive of type `"box"` (or cube) with a size of `1.0`.  Finally the mesh is told to `compile: true` the resulting primitives as we're finished constructing the mesh and want to compile and upload it to the GPU for rendering.
+The [[Mesh]] is recursively instructed to construct a primitive of type `"box"` (or cube) with a size of `1.0`.  Finally the mesh is told to `compile: true` the resulting primitives as we're finished constructing the mesh and want to compile and upload it to the GPU for rendering.
 
 Note that there is no material yet, and if no light was provided to the scene the cube would appear as an ambient lit grey polygon blob with no definition as there is no texture or other material applied yet..
 
@@ -135,7 +135,7 @@ Note that there is no material yet, and if no light was provided to the scene th
     });
 ```
 
-Next we have a few additions, one to MainLoop and one regarding the resize of the camera.  The addResizeable(object) command simply adds any object passed with a resize(x,y) member function to an internal list that will be updated any time the browser dimensions change.  
+Next we have a few additions, one to [[MainLoop]] and one regarding the resize of the [[Camera]].  The addResizeable(object) command simply adds any object passed with a resize(x,y) member function to an internal list that will be updated any time the browser dimensions change.  
 
 This prevents the aspect from skewing when using the default full-screen setup (without fixed aspect).
 
@@ -223,9 +223,9 @@ The example above used nested constructors to build the scene and CubicVR.js exp
     }
 ```
 
-##Doing more
+##Adding more to the [[Scene]]
 
-So far the examples have only shown a single Light, Camera, SceneObject and Mesh, though you can see how it's possible to bind multiple items via the .bind() call, it's also easily done in the Scene constructor as well. Here's an example of using two of each item in the constructor, and a bit of info on how to switch cameras:
+So far the examples have only shown a single [[Light]], [[Camera]], [[SceneObject]] and [[Mesh]], though you can see how it's possible to bind multiple items via the .bind() call, it's also easily done in the Scene constructor as well. Here's an example of using two of each item in the constructor, and a bit of info on how to switch cameras:
 
 ```js
     function webGLStart(gl,canvas) {
@@ -301,15 +301,104 @@ So far the examples have only shown a single Light, Camera, SceneObject and Mesh
     }
 ```
 
+##Making it external
+
+Any of the above constructors can easily be turned into shared resources by placing them in an external file.  At any point where an object is constructed you can pass a string to an external resource, or if prefixed with a # sign you can pull it from an internal document script resource id. 
+
+For this example I'll deconstruct it as much as possible, note it would be acceptable to place the entire scene constructor in just `scene.json`.
+
+Here's what the first example scene might look like if you moved it into external json files:
+
+First the `camera.json` file:
+
+```js
+{
+    name: "the_camera",
+    fov: 60.0,
+    position: [1.0,1.0,-1.0],
+    lookat: [0.0,0.0,0.0]
+}
+```
+then the `light.json` file:
+```js
+{
+    name: "the_light",
+    type: "point",
+    position: [1.0,1.5,-2.0]
+}
+```
+the box mesh `mesh.json` file:
+
+```js
+{
+    primitive: {
+        type: "box",
+        size: 1.0
+    },
+    compile: true
+}
+```
+
+and the `sceneObject.json` file:
+
+```js
+{
+    name: "the_box",
+    position: [0.0,0.0,0.0],
+    mesh: "mesh.json"
+}
+```
+
+then finally, the `scene.json` file:
+
+```js
+{
+    camera: "camera.json", 
+    light: "light.json",
+    sceneObject: "sceneObject.json"
+}
+```
+
+Take note that external files can reference other external files without issue, this also means you can mix XML and JSON resources if desired.  
+
+Now we can see that after externalising the resources the webGLStart function becomes much neater.  Also note that since canvas dimensions aren't passed we do need to handle that:
+
+```js
+function webGLStart(gl,canvas) {
+    // init and setup here
+    var scene = new CubicVR.Scene("scene.json");
+
+    // Ensure our camera starts out the correct size, 
+    // since the json file didn't include canvas dimensions!
+    scene.resize(canvas.width, canvas.height);
+    
+    // Add the default scene camera to the resize list to update on browser resize
+    CubicVR.addResizeable(scene.getCamera());
+
+
+    // Start our main drawing loop, it provides a timer and the gl context as parameters
+    CubicVR.MainLoop(function(timer, gl) {
+        // perform any per-frame operations here
+        // perform any drawing operations here
+        scene.render();
+    });
+}
+```
+
+If you watch the log you'll see the files load in sequence in the network debug of Chrome or Firefox:
+
+```
+[19:50:23.166] GET http://localhost/tutor/scene.json [HTTP/1.1 304 Not Modified 0ms]
+[19:50:23.212] GET http://localhost/tutor/sceneObject.json [HTTP/1.1 304 Not Modified 1ms]
+[19:50:23.252] GET http://localhost/tutor/mesh.json [HTTP/1.1 304 Not Modified 0ms]
+[19:50:23.320] GET http://localhost/tutor/light.json [HTTP/1.1 304 Not Modified 0ms]
+[19:50:23.346] GET http://localhost/tutor/camera.json [HTTP/1.1 304 Not Modified 0ms]
+```
 
 ***
 
 ##WIP
 
-
-##Making it external
-
-*Demonstrate taking the constructors from the previous examples and loading them from external files*
 
 ##Using XML resources
 
