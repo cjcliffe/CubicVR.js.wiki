@@ -159,10 +159,6 @@ Finally we need to add the command to actually draw something to the canvas.  To
 
 ```
 
-***
-
-##WIP
-
 ##Breaking it down even more
 
 The example above used nested constructors to build the scene and CubicVR.js expands the structure for you.  But to get to the root of what's happening it's best explained by unrolling the construction to show the individual operations.  Here's the previous example unrolled into it's various parts:
@@ -305,6 +301,10 @@ So far the examples have only shown a single Light, Camera, SceneObject and Mesh
     }
 ```
 
+
+***
+
+##WIP
 
 
 ##Making it external
