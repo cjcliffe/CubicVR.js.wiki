@@ -165,11 +165,147 @@ Finally we need to add the command to actually draw something to the canvas.  To
 
 ##Breaking it down even more
 
-*Demonstrate deconstructing the constructor into individual objects and manually assembling the scene*
+The example above used nested constructors to build the scene and CubicVR.js expands the structure for you.  But to get to the root of what's happening it's best explained by unrolling the construction to show the individual operations.  Here's the previous example unrolled into it's various parts:
+
+```js
+        function webGLStart(gl,canvas) {
+        // init and setup here
+        // Create the Camera
+        var camera = new CubicVR.Camera({
+            name: "the_camera",
+            fov: 60.0,
+            position: [1.0,1.0,-1.0],
+            lookat: [0.0,0.0,0.0],
+            width: canvas.width,
+            height: canvas.height
+        });
+        
+        // Create the Light
+        var light = new CubicVR.Light({
+            name: "the_light",
+            type: "point",
+            position: [1.0,1.5,-2.0]
+        });
+
+        // Create the Box Mesh
+        var boxMesh = new CubicVR.Mesh({
+            primitive: {
+                type: "box",
+                size: 1.0
+            },
+            compile: true
+        });
+
+        // Create the SceneObject
+        var sceneObject = new CubicVR.SceneObject({
+            name: "the_box",
+            position: [0.0,0.0,0.0],
+            mesh: boxMesh
+        });
+        
+        // Create the Scene
+        var scene = new CubicVR.Scene();
+        
+        // Bind the Camera, Light and SceneObject to the scene
+        // Type will be recognized, alternatively you can use
+        // scene.bindCamera(), scene.bindSceneObject(), 
+        // and scene.bindLight()
+        scene.bind(camera);
+        scene.bind(light);
+        scene.bind(sceneObject);
+
+        // Add the default scene camera to the resize list to update on browser resize
+        CubicVR.addResizeable(camera);
+
+
+        // Start our main drawing loop, it provides a timer and the gl context as parameters
+        CubicVR.MainLoop(function(timer, gl) {
+            // perform any per-frame operations here
+            // perform any drawing operations here
+            scene.render();
+        });
+    }
+```
 
 ##Doing more
 
-*Demonstrate adding additional lights and primitives to the constructor*
+So far the examples have only shown a single Light, Camera, SceneObject and Mesh, though you can see how it's possible to bind multiple items via the .bind() call, it's also easily done in the Scene constructor as well. Here's an example of using two of each item in the constructor, and a bit of info on how to switch cameras:
+
+```js
+    function webGLStart(gl,canvas) {
+        // init and setup here
+        
+        // Here we take the mesh out of the construction, since it's
+        // preferrable to only have one copy of the mesh to save 
+        // memory
+        var boxMesh = new CubicVR.Mesh({
+            primitive: {
+                type: "box",
+                size: 1.0
+            },
+            compile: true
+        });
+                
+        // Add two of each type of item
+        // Basically, you can use the plural 
+        // property (not required) and specify
+        // an array of constructors for each.
+        var scene = new CubicVR.Scene({
+            cameras: [{ // camera array start
+                name: "the_camera",
+                fov: 60.0,
+                position: [1.0,1.0,-1.0],
+                lookat: [0.0,0.0,0.0],
+                width: canvas.width,
+                height: canvas.height,
+            },{ // second camera in array
+                name: "another_camera",
+                fov: 90.0,
+                position: [-1.0,3.0,2.0],
+                lookat: [0.0,0.0,0.0],
+                width: canvas.width,
+                height: canvas.height,
+            }], // camera array end
+            lights: [{
+                name: "the_light",
+                type: "point",
+                position: [1.0,1.5,-2.0]
+            },{ // alter the diffuse color and pos
+                name: "another_light",
+                type: "point",
+                diffuse: [0.0,0.2,0.8],
+                position: [-2.0,1.5,-2.0]
+            }], 
+            sceneObjects: [{
+                name: "the_box",
+                position: [0.0,0.0,0.0],
+                mesh: boxMesh
+            },{ // change up the position and scale a bit
+                name: "another_box",
+                position: [0.0,1.0,1.5],
+                scale: [1.0,2.0,1.0],
+                mesh: boxMesh
+            }],
+        });
+
+        // Add both cameras to the resize list so they're updated when needed
+        CubicVR.addResizeable(scene.getCamera("the_camera"));
+        CubicVR.addResizeable(scene.getCamera("another_camera"));
+
+        // By default the scene will use the first camera, you can change it at runtime.
+        // Uncomment the line below to switch to the second camera:
+        // scene.setCamera("another_camera");
+
+        // Start our main drawing loop, it provides a timer and the gl context as parameters
+        CubicVR.MainLoop(function(timer, gl) {
+            // perform any per-frame operations here
+            // perform any drawing operations here
+            scene.render();
+        });
+    }
+```
+
+
 
 ##Making it external
 
