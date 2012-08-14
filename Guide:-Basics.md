@@ -395,10 +395,25 @@ If you watch the log you'll see the files load in sequence in the network debug 
 [19:50:23.346] GET http://localhost/tutor/camera.json [HTTP/1.1 304 Not Modified 0ms]
 ```
 
+Also if you want to specify multiple items per file you may, just create an array as you would for the constructor:
+
+file `sceneObjects.json`, try loading in place of `sceneObject.json` in `scene.json`:
+```js
+[{
+    name: "the_box",
+    position: [0.0,0.0,0.0],
+    mesh: "mesh.json"
+},{
+    name: "another_box",
+    position: [0.0,1.0,1.5],
+    scale: [1.0,2.0,1.0],
+    mesh: "mesh.json"
+}]
+```
+
+It's also worth noting in this case, that the `mesh.json` file is recognized twice and optimally only a single instance of the mesh will be loaded and used.  If the mesh constructor is repeated twice without externalising (or creating a shared variable such as `boxMesh`) it will  create two separate instances and consume twice as much memory.
+
 ***
-
-##WIP
-
 
 ##Using XML resources
 
