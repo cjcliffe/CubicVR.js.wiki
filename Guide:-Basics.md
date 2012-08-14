@@ -223,9 +223,9 @@ The example above used nested constructors to build the scene and CubicVR.js exp
     }
 ```
 
-##Adding more to the [[Scene]]
+##Adding more to the Scene
 
-So far the examples have only shown a single [[Light]], [[Camera]], [[SceneObject]] and [[Mesh]], though you can see how it's possible to bind multiple items via the .bind() call, it's also easily done in the Scene constructor as well. Here's an example of using two of each item in the constructor, and a bit of info on how to switch cameras:
+So far the examples have only shown a single [[Light]], [[Camera]], [[SceneObject]] and [[Mesh]], though you can see how it's possible to bind multiple items via the .bind() call, it's also easily done in the Scene constructor as well. Here's an example of using two of each item in the constructor:
 
 ```js
     function webGLStart(gl,canvas) {
@@ -319,7 +319,7 @@ First the `camera.json` file:
     lookat: [0.0,0.0,0.0]
 }
 ```
-then the `light.json` file:
+Then the `light.json` file:
 ```js
 {
     name: "the_light",
@@ -327,7 +327,7 @@ then the `light.json` file:
     position: [1.0,1.5,-2.0]
 }
 ```
-the box mesh `mesh.json` file:
+The box mesh `mesh.json` file:
 
 ```js
 {
@@ -339,7 +339,7 @@ the box mesh `mesh.json` file:
 }
 ```
 
-and the `sceneObject.json` file:
+And the `sceneObject.json` file:
 
 ```js
 {
@@ -349,7 +349,7 @@ and the `sceneObject.json` file:
 }
 ```
 
-then finally, the `scene.json` file:
+Then finally, the `scene.json` file:
 
 ```js
 {
@@ -397,7 +397,7 @@ If you watch the log you'll see the files load in sequence in the network debug 
 
 Also if you want to specify multiple items per file you may, just create an array as you would for the constructor:
 
-file `sceneObjects.json`, try loading in place of `sceneObject.json` in `scene.json`:
+File `sceneObjects.json`, try loading in place of `sceneObject.json` in `scene.json`:
 ```js
 [{
     name: "the_box",
@@ -413,11 +413,60 @@ file `sceneObjects.json`, try loading in place of `sceneObject.json` in `scene.j
 
 It's also worth noting in this case, that the `mesh.json` file is recognized twice and optimally only a single instance of the mesh will be loaded and used.  If the mesh constructor is repeated twice without externalising (or creating a shared variable such as `boxMesh`) it will  create two separate instances and consume twice as much memory.
 
-***
 
-##Using XML resources
+##Using XML equivalent resources
 
-*Show the 1-1 equivalence between the JSON and XML constructor format, explain BF-JSON and how it's used throughout the XML process*
+For every constructor you can use a `.js` or `.json` resource; but you can also construct an identical constructor in XML.  CubicVR.js converts all XML files into JSON before using them internally.  It also can parse XML within a worker without the need for DOM, or from a Javascript string containing XML.  
+
+*Note that the XML parser via string or within a worker is limited, and may not support all XML features.  It is recommended you convert your file to [[BadgerFish-JSON]] first if using workers.  [[BadgerFish-JSON]] is also used internally for all XML parsing and can be used directly instead of the XML file*
+
+Here's the previous external example, with some JSON files exchanged for XML files.  I've included two [[SceneObject]]s to represent how arrays are supported.  Also references to both JSON and XML files are used to show how they can be inter-mixed:
+
+Here's the `mesh.xml` file:
+```xml
+<mesh>
+    <primitive>
+        <type>box</type>
+        <size>1.0</size>
+    </primitive>
+    <compile>true</compile>
+</mesh>
+```
+
+The `sceneObjects.xml` file, showing array usage, note the root element can be anything you like:
+```xml
+<mySceneObjects>
+    <sceneObject>
+        <name>the_box</name>
+        <position>0.0,0.0,0.0</position>
+        <mesh>mesh.xml</mesh>
+    </sceneObject>
+    <sceneObject>
+        <name>another_box</name>
+        <position>0.0,1.0,1.5</position>
+        <scale>1.0,2.0,1.0</scale>
+        <mesh>mesh.xml</mesh>
+    </sceneObject>
+</mySceneObjects>
+```
+
+And the `scene.xml` file, utilising previous JSON parts as well:
+```xml
+<scene>
+    <camera>camera.json</camera>
+    <light>light.json</light>
+    <sceneObjects>sceneObjects.xml</sceneObjects>
+</scene>
+```
+
+And the only change required for webGLStart() is:
+```js
+    function webGLStart(gl,canvas) {
+        // init and setup here
+        var scene = new CubicVR.Scene("scene.xml");
+    ...
+```
+
 
 ##Moving on
 
