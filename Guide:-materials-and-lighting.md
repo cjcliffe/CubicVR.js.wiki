@@ -63,6 +63,10 @@ Document:
 </html>
 ```
 
+Resulting render output:
+
+![The new starter scene](http://cjcliffe.github.com/CubicVR.js/guide/materials/materials1.png)
+
 ##Adding some color
 
 The simplest material we can create is to simply use the color, diffuse and specular.
@@ -88,20 +92,25 @@ Alter the code to the following to make the sphere blue, note the primitive will
 
 The sphere now appears blue, with a more saturated shade of blue for diffuse light response and a light blue specular light response.  If not provided, color, diffuse and specular are set to `[0.5, 0.5, 0.5]` by default.  
 
+Resulting render:
+
+![Sphere with the color material applied](http://cjcliffe.github.com/CubicVR.js/guide/materials/materials2.png)
+
+
 
 ##Adding some texture
 
-With the material applied we can now expand it's properties to define what type of texture and U,V mapping to apply.  Texture will provide the surface with more detail and images we've defined instead of solid colors, but it requires a counterpart of `u,v` mapping.
+With the material applied we can expand it's properties to define what type of texture to apply.  Texture will provide the surface with image sources we've defined instead of solid colors, but it requires a counterpart of `u,v` mapping.
 
-###U,V coordinates
+###U,V mapping
 
 U,V is an `x,y` image coordinate, `u,v` (or sometimes `s,t`) normalised to the range of `0.0 - 1.0` and is applied to each vertex on each face.  This information provides each vertex on the mesh with a point in the `u,v,` image space, allowing it to texture the surface accordingly. Without `u,v` coordinates the material will appear as the color of one of the corner pixels of the image only.
 
-Luckily the CubicVR.UVMapper() is provided to handle most procedural `u,v` mapping operations, so you don't necessarily have to define it by hand.
+Luckily the CubicVR.UVMapper() is provided to handle most procedural `u,v` mapping operations, so you don't have to define it by hand.
 
 ###Adding the textures and U,V mapping to the example.
 
-For this example, we'll use a texture from the CubicVR.js repository, (samples/images/2576-diffuse.jpg) and apply it to the [[Material]].  We'll also add a [[UVMapper]] definition to the primitive so that it can be applied.  Also note that we've removed the surface color to allow the texture to provide the color, otherwise it will let it be saturated by the original blue (which may be desirable in other cases).
+For this example, we'll use a texture from the CubicVR.js repository, (samples/images/2576-diffuse.jpg) and apply it to the [[Material]].  We'll also add a [[UVMapper]] definition to the primitive so that it can be applied.  Also note that we've removed the surface color to allow the texture to provide the color, otherwise it will let it be over-saturated by the original blue (which may be desirable in other cases).
 
 The `color` image is added to the material's `texture` property which will recursively create a [[Texture]] object.
 
@@ -129,6 +138,12 @@ To get all that done, alter the code with the following update:
                     compile: true,
                 });
 ```
+
+Resulting render output:
+
+![Sphere with the color texture and u,v applied](http://cjcliffe.github.com/CubicVR.js/guide/materials/materials3.png)
+
+
 
 *It's relevant to note that the U,V mapping is per-primitive, and is not placed within the [[Material]] constructor.  When building a mesh with multiple materials and `u,v` coordinates it can be done in face groups with shared or individual point sets. But that will be touched on more in the next guide.*
 
