@@ -1,4 +1,4 @@
-#Basic Scene Construction and Primitives
+#Basics of Scene Construction
 
 ## Starter document
 
