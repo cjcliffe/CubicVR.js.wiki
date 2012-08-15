@@ -79,7 +79,9 @@ function webGLStart(gl,canvas) {
 
 ```
 
-And with just that, we now have a simple grey point-lit cube on a black backdrop.  
+And with just that, we now have a simple grey point-lit cube on a black backdrop:
+
+![Resulting render of the basic scene](http://cjcliffe.github.com/CubicVR.js/guide/basics/basics1.png)
 
 Next we'll break down the scene constructor and see what happened there.
 
@@ -302,6 +304,10 @@ Here's an example of using two of each item in the constructor:
         });
     }
 ```
+And the resulting render:
+
+![Render with the additional object and light](http://cjcliffe.github.com/CubicVR.js/guide/basics/basics4.png)
+
 
 ##Making it external
 
