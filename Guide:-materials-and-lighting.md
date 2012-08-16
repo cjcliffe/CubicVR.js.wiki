@@ -110,7 +110,7 @@ Luckily the CubicVR.UVMapper() is provided to handle most procedural `u,v` mappi
 
 ###Adding the textures and U,V mapping to the example.
 
-For this example, we'll use a texture from the CubicVR.js repository, (samples/images/2576-diffuse.jpg) and apply it to the [[Material]].  We'll also add a [[UVMapper]] definition to the primitive so that it can be applied.  Also note that we've removed the surface color to allow the texture to provide the color, otherwise it will let it be over-saturated by the original blue (which may be desirable in other cases).
+For this example, we'll use a texture from the CubicVR.js repository, (samples/images/concrete3.jpg) and apply it to the [[Material]].  We'll also add a [[UVMapper]] definition to the primitive so that it can be applied.  Also note that we've removed the surface color to allow the texture to provide the color, otherwise it will let it be over-saturated by the original blue (which may be desirable in other cases).
 
 The `color` image is added to the material's `texture` property which will recursively create a [[Texture]] object.
 
@@ -128,7 +128,7 @@ To get all that done, alter the code with the following update:
                             diffuse: [0.2, 0.1, 1.0],
                             specular: [0.4, 0.4, 0.8],
                             textures: { // color  map
-                                color: "2576-diffuse.jpg",
+                                color: "concrete3.jpg",
                             }
                         },
                         uv: { // U,V project in spherical coordinates
