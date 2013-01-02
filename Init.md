@@ -60,6 +60,18 @@ This function controls the size of the automatic canvas created.  If you wish th
 
 none
 
+## _CubicVR.setFixedAspect( `aspect` )_
+
+This function controls the aspect of the automatic canvas created.  If you wish the canvas to be forced to a specific aspect ratio you can specify it using this function.
+
+**Parameters**:
+
+* `aspect` : A floating-point aspect ratio to match, eg. `(1280/720)`
+
+**Returns**:
+
+none
+
 ## _CubicVR.getCanvas( )_
 
 Retrieve the internally created or assigned canvas that CubicVR has been initialized with.
